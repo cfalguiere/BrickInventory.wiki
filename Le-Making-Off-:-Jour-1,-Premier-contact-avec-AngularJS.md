@@ -12,6 +12,8 @@ $ npm start
 
 ![](https://github.com/cfalguiere/BrickInventory/wiki/images/screenshot-npm-start-error.png)
 
+[[images/screenshot-npm-start-error.png]]
+
 Je dois dire que je n'ai jamais compris l'engouement pour Node et là le premier contact a été difficile. Que peut bien être une "weird error 127" ou "1" ? quel est le code erreur au final ?
 
 Après une rapide recherche sur Internet, "This failure might be due to the use of legacy binary "node"" indique que certaines commandes utilisent toujouts node et le contournement est d'installer node-legacy.
