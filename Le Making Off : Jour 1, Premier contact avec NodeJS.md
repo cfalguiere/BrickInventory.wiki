@@ -33,7 +33,7 @@ Sauf que non !
 [[images/screenshot-npm-start.png]]
 
 
-TODO image 404
+[[images/app-not-found.png]]
 
 Mais on avance, le serveur est bien démarré, et un curl montre qu'il répond, quand on est dans la VM.
 
