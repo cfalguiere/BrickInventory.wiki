@@ -6,7 +6,9 @@ Première chose créer un repo Git BrickInventory pour le projet sur mon compte 
 
 Cloner le projet [angular-seed](https://github.com/angular/angular-seed) et copier les fichiers dans le projet BrickInventory *sans copier le répertoire .git* (sinon vous écrasez votre repo). Il y a probablement des méthodes plus subtiles, mais Git n'est pas le sujet ici.
 
-La premiére étape est de créer la VM. Je n'installe jamais les environnements de développement pour des expérimentations directement sur ma machine. J'utilise Virtual Box et Vagrant. J'ai constaté plus tard que cette configuration est inhabituelle et pose quelques problèmes de démarrage. La VM est headless, elle n'a pas d'environnement graphique. Je partage le disque de l'hôte avec la VM et j'édite le code depuis l'hôte avec mon éditeur de texte habituel, donc je n'ai pas besoin d'un environnement graphique sur le guest.
+La premiére étape est de créer la VM. Je n'installe jamais les environnements de développement pour des expérimentations directement sur ma machine. J'utilise Virtual Box et Vagrant. Si vous être sous Windows, il vous faudra installer en plus msysgit qui fournira un shell bash et l'executable ssh nécessaire à Vagrant.
+
+J'ai constaté plus tard que cette configuration est inhabituelle et pose quelques problèmes de démarrage. La VM est headless, elle n'a pas d'environnement graphique. Je partage le disque de l'hôte avec la VM et j'édite le code depuis l'hôte avec mon éditeur de texte habituel, donc je n'ai pas besoin d'un environnement graphique sur le guest.
 
 ```bash
 $ vagrant init ubuntu/trusty64
