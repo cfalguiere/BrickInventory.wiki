@@ -73,7 +73,7 @@ $ http-server -a 10.0.2.15  -p 8000 -c-1
 
 Et Voilà !
 
-[[mages/app-exemple.png]]
+[[images/app-exemple.png]]
 
 
 
