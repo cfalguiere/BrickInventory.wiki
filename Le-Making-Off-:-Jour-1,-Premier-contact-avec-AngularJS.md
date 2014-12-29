@@ -8,7 +8,7 @@ La commande télécharge un grand nombre de modules npm, puis se termine avec ç
 
 ```bash
 $ npm start
-...
+```
 
 ![[images/screenshot-npm-start-error.png]]
 
