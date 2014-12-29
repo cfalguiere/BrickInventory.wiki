@@ -27,6 +27,7 @@ Voici les outils dont on a besoin a priori :
 - bower et grunt qui sont les outils de gestion de dépendance et de build. Attention la commande grunt donc vous aurez besoin si vous voulez lancer grunt serve ou grunt test est dans le package grunt-cli et non grunt. En pratique, on n'aura pas besoin de grunt. On n'a pas vraiment besoin d'installer bower car le script d'angular-seed l'installe.
 - git même si on utilise git sur le host, car c'est une dépendance de bower
 - nodejs-legacy corrige un problème sur certaines plafes-formes. Le nom du binaire de node à changé et certaines commandes semblent avoir besoin de l'ancien nom. ça 
+- la raison du nodejs-legacy est expliqué dans l'étape suivante
 
 ```
 sudo apt-get update
