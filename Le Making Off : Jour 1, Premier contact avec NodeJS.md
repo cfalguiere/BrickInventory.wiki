@@ -1,6 +1,6 @@
 Comme on démarre avec un squelette, il est possible de lancer l'application squelette pour voir ce que ça donne.
 
-Si on se déplace dans le répertoire brickInventory on voit les répertoires du projet : *app* qui contient l'application à déployer, *bower_components*, *node_modules* et *e2e-tests* dans lequel [angular-seed](https://github.com/angular/angular-seed)a mis les tests.
+Si on se déplace dans le répertoire brickInventory on voit les répertoires du projet : *app* qui contient l'application à déployer, *bower_components*, *node_modules* et *e2e-tests* dans lequel [angular-seed](https://github.com/angular/angular-seed) a mis les tests.
 
 Le déploiement d'une application AngularJS n'est pas très compliqué. La plupart du temps, il suffit de copier le répertoire *app*.  Pour le développement, c'est encore plus simple, il est possible de démarrer le serveur web embarqué dans le projet en utilisant npm start dans le répertoire racine de l'application (brickInventory).
 
