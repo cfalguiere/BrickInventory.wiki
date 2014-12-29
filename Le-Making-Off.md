@@ -26,3 +26,5 @@ Les prérequis
 Voici un aperçu de l'application terminée :
 
 TODO insérer l'image de l'application
+
+Le code finalisé se trouve dans le projet associé à ce Wiki [BrickInventory](https://github.com/cfalguiere/BrickInventory)
