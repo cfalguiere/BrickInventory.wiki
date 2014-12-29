@@ -14,7 +14,7 @@ L'hypothèse que je prend est celle de mon expérience :
 - une vague idée de comment fonctionne AngularJS
 - une connaissance superficielle de Javascript
 - pas de pratique de l'environnement Node
-- développement dans une VM sous Linux
+- développement dans une VM sous Linux en local sur ma machine 
 
 J'ai construit cette application en 2 demi-journées qui sont retracées dans les pages suivantes.
 
