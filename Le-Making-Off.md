@@ -18,3 +18,4 @@ L'hypothèse que je prend est celle de mon expérience :
 
 J'ai construit cette application en 2 demi-journées qui sont retracées dans les pages suivantes.
 
+TODO insérer l'image de l'application
