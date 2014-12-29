@@ -10,7 +10,7 @@ La commande télécharge un grand nombre de modules npm, puis se termine avec ç
 $ npm start
 ```
 
-![[images/screenshot-npm-start-error.png]]
+[[images/screenshot-npm-start-error.png]]
 
 Je dois dire que je n'ai jamais compris l'engouement pour Node et là le premier contact a été difficile. Que peut bien être une "weird error 127" ou "1" ? quel est le code erreur au final ?
 
