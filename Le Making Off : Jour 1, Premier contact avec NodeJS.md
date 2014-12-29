@@ -75,5 +75,7 @@ Et Voilà !
 
 [[images/app-exemple.png]]
 
+Je n'ai jamais été aussi contante de voir une page aussi moche.
+
 
 
