@@ -10,7 +10,7 @@ La commande télécharge un grand nombre de modules npm, puis se termine avec ç
 $ npm start
 ...
 
-[[images/screenshot-npm-start-error.png]]
+![[image](]images/screenshot-npm-start-error.png)
 
 Je dois dire que je n'ai jamais compris l'engouement pour Node et là le premier contact a été difficile. Que peut bien être une "weird error 127" ou "1" ? quel est le code erreur au final ?
 
@@ -51,7 +51,7 @@ Après un reload, Vagrant a fait un peu de magie pour que le port 8000 du guest 
 
 En fait, pas vraiment, car il y a un deuxième problème. Le serveur HTTP utilisé par la commande npm start est bindé sur localhost. 
 
-![image](images/screenshot-npm-start.png)
+![image](https://github.com/cfalguiere/BrickInventory/wiki/images/screenshot-npm-start.png)
 
 L'echo de la ligne de commande lancée par npm start montre que le http-server (le module npm qui est le serveur embarqué dans le projet) est lancé avec l'option -a localhost.
  
@@ -72,10 +72,6 @@ $ http-server -a 10.0.2.15  -p 8000 -c-1
 Et Voilà !
 
 ![image](images/app-exemple.png)
-
-Je crois que je n'ai jamais été aussi contente de voir un truc aussi moche.
-
-Mais l'environnement marche et on va pouvoir avancer.
 
 
 
