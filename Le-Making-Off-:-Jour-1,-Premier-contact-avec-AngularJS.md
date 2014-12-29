@@ -10,8 +10,6 @@ La commande télécharge un grand nombre de modules npm, puis se termine avec ç
 $ npm start
 ```
 
-![](https://github.com/cfalguiere/BrickInventory/wiki/images/screenshot-npm-start-error.png)
-
 [[images/screenshot-npm-start-error.png]]
 
 Je dois dire que je n'ai jamais compris l'engouement pour Node et là le premier contact a été difficile. Que peut bien être une "weird error 127" ou "1" ? quel est le code erreur au final ?
@@ -33,7 +31,7 @@ Après une tasse de thé, l'installation du contournement, et le téléchargemen
 
 Sauf que non. 
 
-![image](images/screenshot-npm-start.png)
+[[images/screenshot-npm-start.png]]
 
 Mais on avance, le serveur est bien démarré, et un curl montre qu'il répond, quand on est dans la VM.
 
@@ -41,7 +39,7 @@ Le premier problème est le serveur tourne dans la VM. La configuration réseau 
 
 On voit sur le log de démarrage de vagrant up que le port SSH (22) est forwardé sur le port 2200.
 
-![image](images/vagrant-startup.png)
+[[images/vagrant-startup.png]]
 
 Nous allons faire pareil en changeant la configuration dans le Vagrantfile. Comme le port 8000 n'est pas utilisé sur l'hôte, il n'est pas nécessaire de changer le numéro.
 
@@ -53,7 +51,7 @@ Après un reload, Vagrant a fait un peu de magie pour que le port 8000 du guest 
 
 En fait, pas vraiment, car il y a un deuxième problème. Le serveur HTTP utilisé par la commande npm start est bindé sur localhost. 
 
-![image](https://github.com/cfalguiere/BrickInventory/wiki/images/screenshot-npm-start.png)
+[[images/screenshot-npm-start.png]]
 
 L'echo de la ligne de commande lancée par npm start montre que le http-server (le module npm qui est le serveur embarqué dans le projet) est lancé avec l'option -a localhost.
  
@@ -73,7 +71,7 @@ $ http-server -a 10.0.2.15  -p 8000 -c-1
 
 Et Voilà !
 
-![image](images/app-exemple.png)
+[[images/app-exemple.png]]
 
 
 
