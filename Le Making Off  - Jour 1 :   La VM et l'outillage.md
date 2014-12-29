@@ -34,8 +34,8 @@ sudo apt-get -y install git
 sudo apt-get -y install nodejs
 sudo apt-get install nodejs-legacy 
 sudo apt-get -y install npm
-npm install -g grunt-cli 
-npm install -g bower 
+sudo npm install -g grunt-cli 
+sudo npm install -g bower 
 
 ```
 Si vous avez copié le projet, ces commandes se trouvent dans un script nommé install-env.bash. Depuis le guest le Vagrantfile et le script bash se trouvent dans /vagrant. Le script est joué à la création de la VM.
