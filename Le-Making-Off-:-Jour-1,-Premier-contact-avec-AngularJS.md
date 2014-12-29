@@ -32,13 +32,15 @@ Sauf que non !
 
 [[images/screenshot-npm-start.png]]
 
+TODO image 404
+
 Mais on avance, le serveur est bien démarré, et un curl montre qu'il répond, quand on est dans la VM.
 
-Le premier problème est le serveur tourne dans la VM. La configuration réseau que l'on utilise (le NAT utilisé par défaut par Vagrant) permet de sortir vers Internet, mais ne permet pas d'entrer sauf spécifiquement sur le port SSH pour que l'on puisse se connecter avec vagrant ssh.
+Le premier problème est le serveur HTTP tourne dans la VM. La configuration réseau que l'on utilise (le NAT utilisé par défaut par Vagrant) permet de sortir vers Internet, mais ne permet pas d'entrer sauf spécifiquement sur le port SSH pour que l'on puisse se connecter avec vagrant ssh.
 
 On voit sur le log de démarrage de vagrant up que le port SSH (22) est forwardé sur le port 2200.
 
-![image](images/vagrant-startup.png)
+[[images/vagrant-startup.png]]
 
 Nous allons faire pareil en changeant la configuration dans le Vagrantfile. Comme le port 8000 n'est pas utilisé sur l'hôte, il n'est pas nécessaire de changer le numéro.
 
@@ -48,12 +50,13 @@ config.vm.network "forwarded_port", guest: 8000, host: 8000
 
 Après un reload, Vagrant a fait un peu de magie pour que le port 8000 du guest apparaisse comme le port 8000 de l'hôte. Donc, en principe, la requête http://localhost:8000/app/index.html marche dans un navigateur sur l'hôte. 
 
-En fait, pas vraiment, car il y a un deuxième problème. Le serveur HTTP utilisé par la commande npm start est bindé sur localhost. 
+En fait, pas vraiment, car il y a un deuxième problème. Le serveur HTTP utilisé par la commande *npm start* est bindé sur localhost. 
 
-![image](https://github.com/cfalguiere/BrickInventory/wiki/images/screenshot-npm-start.png)
-
-L'echo de la ligne de commande lancée par npm start montre que le http-server (le module npm qui est le serveur embarqué dans le projet) est lancé avec l'option -a localhost.
+L'echo du *npm start* ci-dessous montre que le http-server (le module npm qui est le serveur embarqué dans le projet) est lancé avec l'option -a localhost.
  
+[[images/screenshot-npm-start.png]]
+
+
 Cela signifie qu'il n'écoute que les requêtes entrantes arrivant sur localhost. Mais dans notre VM, l'interface sur laquelle arrivent les requêtes est eth0, et pas localhost.
 
 Le contournement est d'utiliser http-server directement. Pour cela, il faut l'installer via npm.
@@ -70,7 +73,7 @@ $ http-server -a 10.0.2.15  -p 8000 -c-1
 
 Et Voilà !
 
-![image](images/app-exemple.png)
+[[mages/app-exemple.png]]
 
 
 
