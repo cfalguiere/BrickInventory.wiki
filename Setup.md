@@ -71,10 +71,12 @@ Starting up http-server, serving ./ on: http://10.0.2.15:8000
 Hit CTRL-C to stop the server
 ```
 
+## Visit the app
+
 Point your browser to http://localhost:8000/app/index.html 
 Please not localhost, and I agree it's weird. Vagrant did some black magic and forwarded port seems to be on your host.
 
-Your browser show display this page
+Your browser should display this page
 [[images/app-final.png]]
 
 If you changed the forwarded port during 'vagrant up', please change the port in the url accordingly.
