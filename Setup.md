@@ -13,8 +13,11 @@ This page explains how to download the projet and setup the vagrant box with the
 $ git clone git@github.com:cfalguiere/BrickInventory.git
 $ cd BrickInventory/
 ```
+## Overview of the system with host and guest 
 
-Set up the Ubuntu box
+[[images/sety-up.png]]
+
+## Set up the Ubuntu box
 ```bash
 $ vagrant up 
 ```
