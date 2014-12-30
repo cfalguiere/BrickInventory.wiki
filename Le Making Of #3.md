@@ -1,3 +1,5 @@
+# Jour 1, Premier contact avec NodeJS
+
 Comme on démarre avec un squelette, il est possible de lancer l'application squelette pour voir ce que ça donne.
 
 Si on se déplace dans le répertoire brickInventory on voit les répertoires du projet : *app* qui contient l'application à déployer, *bower_components*, *node_modules* et *e2e-tests* dans lequel [angular-seed](https://github.com/angular/angular-seed) a mis les tests.
