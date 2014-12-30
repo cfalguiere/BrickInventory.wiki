@@ -1,6 +1,6 @@
 Le [tutorial ](http://www.toptal.com/angular-js/a-step-by-step-guide-to-your-first-angularjs-app) qui m'a servi de base est un bon point de départ car c'est un tableau qui liste des courses de F1. 
 
-[[images/app-exemple.png]]
+[[images/app-driver.png]]
 
 C'est à peu près ce à quoi je veux arriver, sauf que j'ai des briques, une structure de données plus simple et pas de service externe pour fournir les données. Je peux embarquer la liste des briques et leur description dans l'application.
 
