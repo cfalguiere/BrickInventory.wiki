@@ -92,7 +92,22 @@ A noter, il faut quand même indiquer les fichier à charger pour rendre la page
 
 <body ng-app="BrickInventoryApp" ng-controller="bricksController" >
 
-  <!-- table qui affiche les données -->
+  <table>
+    <thead>
+        <tr>
+          <th></th>
+          <th>Name</th>
+          <th>Quantity</th>
+        </tr>
+    </thead>
+    <tbody>
+      <tr ng-repeat="brick in bricksList">
+        <td><img src="img/bricks/{{brick.itemId}}.gif" /></td>
+        <td>{{brick.itemName}}</td>
+        <td>{{brick.quantity}} </td>
+      </tr>
+    </tbody>
+  </table>
 
   <script src="bower_components/angular/angular.js"></script>
   <script src="bower_components/angular-route/angular-route.js"></script>
