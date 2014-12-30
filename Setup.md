@@ -55,7 +55,7 @@ INFO [PhantomJS 1.9.8 (Linux)]: Connected on socket oaZeY8ZORR6sNQ2sGwRk
 PhantomJS 1.9.8 (Linux): Executed 3 of 3 SUCCESS (0.232 secs / 0.038 secs)
 ```
 
-## Start the app  server 
+## Start the app  server in development mode
 
 Either stop the test tool (Ctrl-C) 
 
