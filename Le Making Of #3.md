@@ -81,5 +81,4 @@ Et Voilà !
 
 Je n'ai jamais été aussi contante de voir une page aussi moche.
 
-
-
+[Page Suivante](https://github.com/cfalguiere/BrickInventory/wiki/Le-Making-Of-%234]
