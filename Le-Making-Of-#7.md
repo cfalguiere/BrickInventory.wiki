@@ -67,7 +67,7 @@ Bon, après revue, c'est assez logique, les tests ne sont pas dans la liste des 
     ],
 ...
 ```
-Allez dis il sont pas beaux mes fichiers de test ? 
+Allez dis, ils sont pas beaux mes fichiers de test ? 
 
 Est ce ça change quelque chose ? 
 
@@ -124,8 +124,11 @@ Allez s'il te plait je voudrait bien voir un test marcher d'ici ce soir ...
 Si, si, ça marche. Le test échoue, ça veut dire que le test a été lancé !!!
 
 Bizarrement, je n'ai rien installé pour utiliser PhantomJS, il a l'air de venir avec Firefox. 
+Les modules npm comme karma-phantomjs-launcher sont également téléchargés tout seuls par gestion des dépendances lors du lancement de 'npm test'.
 
-Et au fait le code test ? Hmmm, ça peut attendre.
+## Et au fait le code test ? 
+
+Hmmm, ça peut attendre.
 
 Allez, 1 tartine, 2 barres de chocolat, un demi-litre de thé pour tenir le coup, et normalement on devrait avoir un test avant ce soir.
 
