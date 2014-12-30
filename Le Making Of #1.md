@@ -1,3 +1,5 @@
+# Le Making Of
+
 Pendant mes vacances, j'ai eu une idée pour trier les kits Lego Wedo : faire une application Web qui me simplifie le travail, en particulier le comptage et le repérage du nombre de pièces dans le kit. Le même programme pourrait s'appliquer au comptage des kits Mindstorms, mais pour l'instant gardons un objectif simple.
 
 L'application 
