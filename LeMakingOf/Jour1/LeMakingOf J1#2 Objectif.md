@@ -20,4 +20,6 @@ J'écris ces lignes après avoir fait la V1, donc voici un aperçu de l'applicat
 Le code finalisé se trouve dans le projet associé à ce Wiki [BrickInventory](https://github.com/cfalguiere/BrickInventory)
 
 &nbsp;
-TODO la suite
+
+
+[[Voir la suite|LeMakingOf J1#3 Prérequis]]
