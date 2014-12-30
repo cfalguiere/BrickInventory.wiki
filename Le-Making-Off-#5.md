@@ -2,6 +2,8 @@
 
 Un bouton est ajouté sur la page. Lorsqu'on clique sur ce bouton, le compteur de la pièce est incrémenté.
  
+## Ajout d'un bouton et d'un compteur 
+
 [[images/app-j1-v2.png]]
 
 Le bouton utilise une directive ng-click qui associe la fonction *found()* au click sur le bouton Found. L'affichage est aussi modifié pour afficher le compteur.
@@ -64,3 +66,13 @@ angular.module('BrickInventoryApp.controllers', [])
     };
 });
 ```
+
+A la fin de cette après midi, j'ai validé que je pouvais faire ce que je voulais. L'environnement a été un peu pénible a mettre en place, mais finalement il se fait oublier.
+
+En revanche, le debug a été une vrai galère. Il n'y a pas de compilation. La moindre virgule ounliée dans une liste génère une erreur de compilation du javascript et ça :
+
+[[images/app-j1-v2-fail.png]]
+
+Au bout d'un moment, on fini par comprendre que ça, ça veut dire que ça ne compile pas ... quelque part.
+
+L'étape suivante sera la finalisation de l'environnement pour pouvoir faire des tests unitaires et sécuriser le code. Au moins le test unitaire indique où ça ne compile pas. L'autre objectif est de comprendre la partie factory/service.
