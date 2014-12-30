@@ -71,7 +71,7 @@ Allez dis il sont pas beaux mes fichiers de test ?
 
 Est ce ça change quelque chose ? 
 
-Non, preuve à l'appui.
+Non, preuve à l'appui. Il a l'air d'attendre quelque chose.
 
 [[images/j2/test-without-browser.png]]
 
