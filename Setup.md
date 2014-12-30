@@ -24,7 +24,7 @@ If Vagrant compains about port 8000 being already in use, change the port 8000 f
 
 For instance   
 ```bash
-config.vm.network "forwarded_port", guest: 8000, host: *18000*
+config.vm.network "forwarded_port", guest: 8000, host: 18000
 ```
 Do not change the guest port
 
