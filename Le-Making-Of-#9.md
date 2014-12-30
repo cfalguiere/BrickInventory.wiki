@@ -254,7 +254,7 @@ Il y a maintenant une double condition à l'affichage : show et shapeFilter doiv
     </tbody>
 ```
 
-
+[[images/j2/app-j2-v3.png]]
 
 
 
