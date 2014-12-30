@@ -77,7 +77,7 @@ Non, preuve à l'appui. Il a l'air d'attendre quelque chose.
 
 En fait il faut un browser. Soit, je peux comprendre que le moteur Javascript soit dans un browser.
 
-C'est juste que ça ne m'arrange pas. Je n'ai pas de couche graphique sur la VM. Ces VM sont en principe destinées à être serveur et n'installent pas tous les services d'un poste de travaiL. Je pourrai la lancer en GUI si besoin, même si ça ne m'arrange pas trop.
+C'est juste que ça ne m'arrange pas. Je n'ai pas de couche graphique sur la VM. Ces VM sont en principe destinées à être serveur et n'installent pas tous les services d'un poste de travail. Je pourrai la lancer en GUI si besoin, même si ça ne m'arrange pas trop.
 
 Je n'ai pas trouvé le package Chrome, mais Firefox est disponible en package. 
 
