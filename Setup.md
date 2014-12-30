@@ -33,6 +33,7 @@ Do not change the guest port
 $ vagrant ssh
 ```
 You're into the VM. 
+
 All files lying in the directory where you ran vagrant up are available at /vagrant.
 
 ```bash
@@ -40,7 +41,9 @@ $ cd /vagrant/brickInventory
 $ npm test
 ```
 Wait until everything is downloaded. 
+
 I could not get rid of this request. Reply whatever is your choice.
+
 [?] May bower anonymously report usage statistics to improve the tool over time? Yesn) Y
 
 When the process is done, it should show
@@ -52,6 +55,7 @@ PhantomJS 1.9.8 (Linux): Executed 3 of 3 SUCCESS (0.232 secs / 0.038 secs)
 ## Start the app  server 
 
 Either stop the test tool (Ctrl-C) 
+
 or open another command shell on you host, proceed to the directory where you've cloned the repository and open another ssh connection
 ```bash
 $ cd BrickInventory/
@@ -74,9 +78,11 @@ Hit CTRL-C to stop the server
 ## Visit the app
 
 Point your browser to http://localhost:8000/app/index.html 
-Please not localhost, and I agree it's weird. Vagrant did some black magic and forwarded port seems to be on your host.
+
+Please note that the server is *localhost*. I agree it's weird. Vagrant did some black magic and forwarded port seems to be on your host.
 
 Your browser should display this page
+
 [[images/app-final.png]]
 
 If you changed the forwarded port during 'vagrant up', please change the port in the url accordingly.
@@ -84,6 +90,7 @@ If you changed the forwarded port during 'vagrant up', please change the port in
 ## Sharing the app with other computers
 
 The current box configuration does not allow incoming requests from other computers. 
+
 In you want the app server to be visible, you must create a box connected to your local network.
 
 Edit the Vagrantfile and add a public-network configuration. After a reload, this interface will show up as eth1. 
