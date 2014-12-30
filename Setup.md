@@ -15,7 +15,7 @@ $ cd BrickInventory/
 ```
 ## Overview of the system with host and guest 
 
-[[images/sety-up.png]]
+[[images/setup.png]]
 
 ## Set up the Ubuntu box
 ```bash
