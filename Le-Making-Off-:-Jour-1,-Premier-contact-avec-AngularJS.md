@@ -8,7 +8,7 @@ Cet exemple est constitué d'une page HTML qui agit comme vue principale et un c
 
 Le squelette [angular-seed](https://github.com/angular/angular-seed) est structuré un peu différement avec des vues séparées. Je vais ignorer ce concept pour le moment car l'application n'a qu'une page. Je laisse aussi de côté les directives pour le moment.
 
-Le contrôleur initialisera les données du modèle. Ce sera un point à revoir, mais pour l'instant je croise des exemples de service, de factories, de provider et tout cas n'est pas très clair. En plus, les implémentations ne sont pas directement réutilisables car je n'ai pas de service.
+Le contrôleur initialisera les données du modèle. Ce sera un point à revoir, mais pour l'instant je croise des exemples de service, de factories, de provider et tout cas n'est pas très clair. En plus, les implémentations ne sont pas directement réutilisables car je n'ai pas de service REST.
 
 
 
@@ -41,7 +41,7 @@ La variable brickList est dans le scope de l'application *BrickInventoryApp* dé
   </table>
 ```
 
-L'application  BrickInventoryApp est définie dans et elle doit lister les modules qui sont lui sont attachés. 
+L'application  BrickInventoryApp est définie dans le fichier app.js qui est le point d'entrée pour Angular et elle doit lister les modules qui sont lui sont attachés. 
 
 ```javascript
 // app.js
@@ -51,7 +51,7 @@ angular.module('BrickInventoryApp', [
 ]);
 ```
 
-Un de ces modules est BrickInventoryApp.controllers qui contient le controleur bricksController.
+Un de ces modules est BrickInventoryApp.controllers qui contient le controleur bricksController. Il est dans un fichier différent, controller.js, mais il n'y a pas vraiment de contrainte. 
 
 ```javascript
 // controller.js
@@ -92,7 +92,22 @@ A noter, il faut quand même indiquer les fichier à charger pour rendre la page
 
 <body ng-app="BrickInventoryApp" ng-controller="bricksController" >
 
-  <!-- table qui affiche les données -->
+  <table>
+    <thead>
+        <tr>
+          <th></th>
+          <th>Name</th>
+          <th>Quantity</th>
+        </tr>
+    </thead>
+    <tbody>
+      <tr ng-repeat="brick in bricksList">
+        <td><img src="img/bricks/{{brick.itemId}}.gif" /></td>
+        <td>{{brick.itemName}}</td>
+        <td>{{brick.quantity}} </td>
+      </tr>
+    </tbody>
+  </table>
 
   <script src="bower_components/angular/angular.js"></script>
   <script src="bower_components/angular-route/angular-route.js"></script>
