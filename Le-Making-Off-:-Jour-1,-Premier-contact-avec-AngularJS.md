@@ -8,7 +8,7 @@ Cet exemple est constitué d'une page HTML qui agit comme vue principale et un c
 
 Le squelette [angular-seed](https://github.com/angular/angular-seed) est structuré un peu différement avec des vues séparées. Je vais ignorer ce concept pour le moment car l'application n'a qu'une page. Je laisse aussi de côté les directives pour le moment.
 
-Le contrôleur initialisera les données du modèle. Ce sera un point à revoir, mais pour l'instant je croise des exemples de service, de factories, de provider et tout cas n'est pas très clair. En plus, les implémentations ne sont pas directement réutilisables car je n'ai pas de service.
+Le contrôleur initialisera les données du modèle. Ce sera un point à revoir, mais pour l'instant je croise des exemples de service, de factories, de provider et tout cas n'est pas très clair. En plus, les implémentations ne sont pas directement réutilisables car je n'ai pas de service REST.
 
 
 
