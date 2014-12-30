@@ -10,7 +10,7 @@ L'application
 
 Donc voilà au travail. L'interface peut être faite simplement en Angular JS. C'est un bon moyen de s'y mettre. Pas besoin de base de données, le but est simplement de compter les pièces.
 
-Ce making off est un journal de bord, mais il peut aussi être une sorte de tutorial de démarrage pour débutant. Il n'a pas vocation a être maintenu et il utilise les versions des outils en décembre 2014.
+Ce making of est un journal de bord, mais il peut aussi être une sorte de tutorial de démarrage pour débutant. Il n'a pas vocation a être maintenu et il utilise les versions des outils en décembre 2014.
 
 L'hypothèse que je prend est celle de mon expérience : 
 - une vague idée de comment fonctionne AngularJS
@@ -32,4 +32,4 @@ Voici un aperçu de l'application terminée :
 
 Le code finalisé se trouve dans le projet associé à ce Wiki [BrickInventory](https://github.com/cfalguiere/BrickInventory)
 
-[Page suivante](https://github.com/cfalguiere/BrickInventory/wiki/Le-Making-Of-%232)
+[Voir la suite](https://github.com/cfalguiere/BrickInventory/wiki/Le-Making-Of-%232)
