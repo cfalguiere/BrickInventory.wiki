@@ -22,6 +22,10 @@ C'est un bon cas d'usage pour se mettre à AngularJS :
 
 &nbsp;
 
+A noter, c'est de l'Angular 1. 
+
+&nbsp;
+
 Donc voilà au travail. Vous me suivez ?
 
 [[Voir la suite|LeMakingOf J1#2 Objectif]]

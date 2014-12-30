@@ -52,7 +52,7 @@ Voir [[Setup]] pour plus d'information.
 
 Si vous voulez découvrir les premiers pas avec AngularJS, le parcours commence ici
 
-&nsbsp;
+&nbsp;
 
 TODO Voir la suite
 

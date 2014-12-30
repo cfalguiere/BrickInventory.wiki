@@ -21,5 +21,4 @@ Le code finalisé se trouve dans le projet associé à ce Wiki [BrickInventory](
 
 &nbsp;
 
-
 [[Voir la suite|LeMakingOf J1#3 Prérequis]]
