@@ -153,3 +153,5 @@ Le résultat est un peu plus propre.
 [[images/app-j1-v1-with-CSS.png]]
 
 A noter, il faut redémarrer le serveur quand on change le code Javascript (Ctrl-C puis relancer) mais les changements du code HTML peuvent se faire à chaud avec un simple rechargement de la page.
+
+[Page Suivante](https://github.com/cfalguiere/BrickInventory/wiki/Le-Making-Of-%235]
