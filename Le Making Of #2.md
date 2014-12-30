@@ -1,3 +1,5 @@
+# Le Making Of :   Jour 1,   La VM et l'outillage
+
 La première question quand on commence ce type de travail, c'est comment je commence et de quoi j'ai besoin pour faire la v0.0.
 
 J'ai jeté un coup d'oeil à [WebStorm](https://www.jetbrains.com/webstorm/) C'est un outil puissant mais comme tous les IDE, ça vient avec ses propres contraintes et pour une application aussi simple les besoins sont assez basiques. 
