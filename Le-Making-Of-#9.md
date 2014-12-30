@@ -163,6 +163,35 @@ Il faut rajouter les éléments que la vue attend
 - shapesList
 - filterByShape
 
+
+Le test du contrôleur 
+```javascript
+describe('bricksController test', function(){
+
+        beforeEach(module('BrickInventoryApp'));
+
+        it('should create shapeList with 4 3 shapes', inject(function($controller) {
+          var scope = {}
+          var ctrl = $controller('bricksController', {$scope:scope});
+
+          expect(scope.shapesList.length).toBe(3);
+        }))
+
+        it('should set shapeFilter to true for each Brick and false for other shapes', inject(function($controller) {
+          var scope = {}
+          var ctrl = $controller('bricksController', {$scope:scope});
+          var bricksList = scope.bricksList;
+          scope.filterByShape("Brick");
+
+          expect(bricksList[0].shapeFilter).toBe( false);
+          expect(bricksList[4].shapeFilter).toBe( true);
+        }))
+
+});
+```
+
+Le code du contrôleur
+
 ```javascript
 angular.module('BrickInventoryApp.controllers', [])
   .controller('bricksController', function($scope, bricksFactory, shapesService) {
@@ -185,7 +214,7 @@ angular.module('BrickInventoryApp.controllers', [])
     };
 
 });
-``
+```
 
 Que noter :
 - shapeService est injecté dans le contrôleur sur la deuxième ligne
