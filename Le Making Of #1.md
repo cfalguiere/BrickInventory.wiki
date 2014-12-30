@@ -30,3 +30,5 @@ Voici un aperçu de l'application terminée :
 [[images/app-final.png]]
 
 Le code finalisé se trouve dans le projet associé à ce Wiki [BrickInventory](https://github.com/cfalguiere/BrickInventory)
+
+[Page suivante](https://github.com/cfalguiere/BrickInventory/wiki/Le-Making-Off-%232)
