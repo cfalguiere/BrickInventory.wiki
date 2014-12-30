@@ -41,7 +41,7 @@ La variable brickList est dans le scope de l'application *BrickInventoryApp* dé
   </table>
 ```
 
-L'application  BrickInventoryApp est définie dans et elle doit lister les modules qui sont lui sont attachés. 
+L'application  BrickInventoryApp est définie dans le fichier app.js qui est le point d'entrée pour Angular et elle doit lister les modules qui sont lui sont attachés. 
 
 ```javascript
 // app.js
@@ -51,7 +51,7 @@ angular.module('BrickInventoryApp', [
 ]);
 ```
 
-Un de ces modules est BrickInventoryApp.controllers qui contient le controleur bricksController.
+Un de ces modules est BrickInventoryApp.controllers qui contient le controleur bricksController. Il est dans un fichier différent, controller.js, mais il n'y a pas vraiment de contrainte. 
 
 ```javascript
 // controller.js
