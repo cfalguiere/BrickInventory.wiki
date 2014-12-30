@@ -1,4 +1,4 @@
-# Le Making Of :   Jour 1,   La VM et l'outillage
+# Jour 1, La VM et l'outillage
 
 La première question quand on commence ce type de travail, c'est comment je commence et de quoi j'ai besoin pour faire la v0.0.
 
