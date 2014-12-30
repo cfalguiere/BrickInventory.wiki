@@ -119,7 +119,7 @@ Allez s'il te plait je voudrait bien voir un test marcher d'ici ce soir ...
 
 ça marche !!! 
 
-[[images/j2/test-fail-module-not-found.png]
+[[images/j2/test-fail-module-not-found.png]]
 
 Si, si, le test échoue, ça veut dire que le test a été lancé !!!
 
