@@ -5,7 +5,9 @@ Quel est le problème avec les test unitaires ?
 
 Le socle vient avec un exemple de test dans e2e-tests qui utilise [Jasmine](http://jasmine.github.io/) dans e2e-tests/scenario.js, [Protractor](http://angular.github.io/protractor/#/) un outil de test d'IHM équivalent à Selenium  et une configuration pour [Karma](http://karma-runner.github.io/0.12/index.html) qui est un test runner.
 
-Lancons ça pour voir. La suite de test se lance avec *'npm test'*.
+Lancons ça pour voir. 
+
+La suite de test se lance avec *'npm test'*.
 
 [[images/j2/karma-fail.png]]
 
@@ -48,7 +50,9 @@ module.exports = function(config){
 };
 ```
 
-Tout marche bien mais ça ne fait aucun test. Bon, après revue, c'est assez logique, les tests ne sont pas dans la liste des fichiers, les tests dans test/unit et mes fichiers app.js, controllers.js et factories.js.
+Tout marche bien mais ça ne fait aucun test. 
+
+Bon, après revue, c'est assez logique, les tests ne sont pas dans la liste des fichiers. On ajoute les tests de test/unit/ et mes fichiers app.js, controllers.js et factories.js de app/
 
 ```javascript
 // karma.conf.js
@@ -63,13 +67,13 @@ Tout marche bien mais ça ne fait aucun test. Bon, après revue, c'est assez log
     ],
 ...
 ```
-Au passage j'ai noté un truc amusant. 
+Allez dis il sont pas beaux mes fichiers de test ? 
 
-[[images/j2/node-constant-warn.png]]
+Est ce ça change quelque chose ? 
 
-Quelle que soit l'erreur (ici une virgule oubliée dans le fichier de config) le même warning est affiché. Souvenez vous, celui du début qui indique que la commande 'node' est utilisée. En fait j'ai eu de la chance au début que le message soit pertinent dans ce cas là, vu que dans 99% des cas il ne l'est pas. Je suppose qu'à la longue on ne voit plus ce genre de chose, mais au début c'est déroutant.
+Non, preuve à l'appui.
 
-Est ce que rajouter les fichiers de test change quelque chose ? Non.
+[[images/j2/test-without-browser.png]]
 
 En fait il faut un browser. Soit, je peux comprendre que le moteur Javascript soit dans un browser.
 
@@ -81,7 +85,7 @@ Je n'ai pas trouvé le package Chrome, mais Firefox est disponible en package.
 sudo apt-get -y install firefox
 ```
 
-Contre tout attente Firefox s'installe. Une retouche à la configuration et go ...
+Contre toute attente Firefox s'installe. Une retouche à la configuration et go ...
 
 ```javascript
 // karma.conf.js
@@ -111,6 +115,8 @@ Pas de panique ! C'était plus ou moins prévisible. Lancer firefox headless né
 ...
 ```
 
+Allez s'il te plait je voudrait bien voir un test marcher d'ici ce soir ...
+
 ça marche !!! 
 
 [[images/j2/test-fail-module-not-found.png]
@@ -121,5 +127,5 @@ Bizarrement, je n'ai rien installé pour utiliser PhantomJS, il a l'air de venir
 
 Et au fait le code test ? Hmmm, ça peut attendre.
 
-Allez, 2 barres de chocolat, une mug de thé pour tenir le coup, et normalement on devrait avoir un test avant ce soir.
+Allez, 1 tartine, 2 barres de chocolat, un demi-litre de thé pour tenir le coup, et normalement on devrait avoir un test avant ce soir.
 
