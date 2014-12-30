@@ -85,11 +85,137 @@ angular.module('BrickInventoryApp', [
 ```
 
 Mon test doit passer maintenant. Et oui ! 
+[[images/j2/test-success-j2-v2.png]]
 
-## La mise à jour de la page
+Au passage, je n'ai pas compris pourquoi j'ai toujours 3 test en plus depuis le début. Si quelqu'un sait me dire, n'hésitez pas ...
 
+
+## L'ajout de la colonne
+
+```html
     <tbody>
       <tr ng-repeat="brick in bricksList" ng-show="brick.show">
+        <td><img src="img/bricks/{{brick.itemId}}.gif" /></td>
+        <td>{{brick.itemName}}</td>
+        <td>{{brick.groupName}}</td>
+        <td>{{brick.count}}/{{brick.quantity}} </td>
+	<td><button class="btn btn-default" ng-click="found(brick)">Found</button></td>
+      </tr>
+    </tbody>
+```
+
+Il faut pour ça que la liste soit initialisée avec un attribut 'groupName'.
+
+```javascript
+angular.module('BrickInventoryApp.factories', [])
+  .factory('bricksFactory', function() {
+...            
+    function buildBrick(id, name, qty, colorId, groupName) {
+       return { 
+        itemId: id,
+        itemName: name,
+        quantity: qty,
+        colorId: colorId,
+        groupName: groupName,
+ 	      count: 0,
+	      show: true 
+      };
+    }
+    
+    brickList.push(buildBrick("9581-1", "WeDo Robotics USB Hub", 1, 0, "Robotics"));
+...
+
+On a maintenant une nouvelle colonne affichant la forme de la brique.
+
+[[images/j2/app-j2-v2.png]]
+
+## Le filtre
+
+Et pour finir le filtre. 
+
+On va rajouter une barre de boutons en haut de la page. La balise HTML pour les listes déroulantes est 'select' et AngularJS ajoute des attributes ng-model, ng-options, ng-click, pour configurer cette liste.
+
+- ng-model indique quel attribut du modèle est mappé, c'est à dire sert à définir la ligne sélectionnée et alimentée lorsque l'utilisateur sélectionne une valeur
+- ng-options est l'itérateur qui alimente la liste d'options. La syntaxe utilisée indique que l'on veut les valeurs de la liste shapesList telles qu'elles sont dans la liste. Cette liste contient des chaînes.
+- ng-click indique le callback qui sera appellé lorsque l'utiliseur fait son choix
+
+```html
+<!-- index.html -->
+...
+            <div class="panel-heading">Brick Inventory</div>
+            <div class="panel-body">
+              <form>
+                   &nbsp;
+                   Filters: 
+                   &nbsp;
+                   <select ng-model="selectedShape" ng-options="shape for shape in shapesList"
+                           ng-click="filterByShape(selectedShape)">
+                      <option value="">-- choose shape --</>    
+                   </select>
+                </form>
+            </div>
+...
+
+## Et maintenant le contrôleur 
+
+Il faut rajouter les éléments que la vue attend
+- selectedShape
+- shapesList
+- filterByShape
+
+```javascript
+angular.module('BrickInventoryApp.controllers', [])
+  .controller('bricksController', function($scope, bricksFactory, shapesService) {
+    
+    $scope.bricksList = bricksFactory
+    
+    $scope.shapesList = shapesService.selectShapes($scope.bricksList);
+    $scope.selectedShape = null; 
+
+    $scope.filterByShape = function(selectedShape) {
+      if (selectedShape == null) {
+        angular.forEach($scope.bricksList, function(brick) { 
+          brick.shapeFilter = true;
+        } )
+      } else {
+        angular.forEach($scope.bricksList, function(brick) { 
+          brick.shapeFilter = (brick.groupName == selectedShape);
+        } )
+      }
+    };
+
+});
+``
+
+Que noter :
+- shapeService est injecté dans le contrôleur sur la deuxième ligne
+- les élements du modèle accessibles depuis la vue sont ajouté à $scope
+- la même technique est utilisée que pour show mais cette fois avec shapeFilter
+- il y a plusieurs manières de faire une boucle avec AngularJS. angular.forEach est la variante Angular. Pour chaque élement de bricksList, la foncton déclarée est appelée. ça n'est pas forcément très efficace par rapport à une boucle for mais c'est idiomatique
+
+Il faut ajouter l'attribut sur la brique 
+
+```javascript
+// bricksFactory
+    function buildBrick(id, name, qty, colorId, groupName) {
+       return { 
+        itemId: id,
+        itemName: name,
+        quantity: qty,
+        colorId: colorId,
+        groupName: groupName,
+ 	count: 0,
+        shapeFilter: true,
+	show: true 
+      };
+    }
+```
+
+Il y a maintenant une double condition à l'affichage : show et shapeFilter doivent être à true
+
+```html
+    <tbody>
+      <tr ng-repeat="brick in bricksList" ng-show="(brick.show && brick.shapeFilter)">
         <td><img src="img/bricks/{{brick.itemId}}.gif" /></td>
         <td>{{brick.itemName}}</td>
         <td>{{brick.groupName}}</td>
@@ -97,11 +223,9 @@ Mon test doit passer maintenant. Et oui !
 	    <td><button class="btn btn-default" ng-click="found(brick)">Found</button></td>
       </tr>
     </tbody>
+```
 
 
-[[images/j2/test-success-j2-v2.png]]
-
-Au passage, je n'ai pas compris pourquoi j'ai toujours 3 test en plus depuis le début. Si quelqu'un sait me dire ...
 
 
 
