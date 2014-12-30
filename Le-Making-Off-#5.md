@@ -31,7 +31,7 @@ angular.module('BrickInventoryApp.controllers', [])
  
     $scope.found = function(brick) {
         brick.count++;
-	alert("Found " + brick.itemName);
+        alert("Found " + brick.itemName);
     };
 });
 ```
