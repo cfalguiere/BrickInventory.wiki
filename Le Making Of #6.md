@@ -129,6 +129,11 @@ et le fichier supplémentaire dans les ressources de la page
 </html>
 ```
 
+On passe forcément pas une période ça : 
+
+[[images/app-j1-v2-fail.png]]
+
+
 
 ----
 
