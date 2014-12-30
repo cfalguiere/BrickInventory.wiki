@@ -70,7 +70,7 @@ L'application a un nouveau module et un nouveau fichier de ressources :
 angular.module('BrickInventoryApp', [
   'BrickInventoryApp.controllers',
   'BrickInventoryApp.factories',
-  'BrickInventoryApp.factories'
+  'BrickInventoryApp.services'
 ]);
 
 ```html
