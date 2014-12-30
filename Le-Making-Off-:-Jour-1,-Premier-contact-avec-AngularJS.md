@@ -11,7 +11,6 @@ Le squelette [angular-seed](https://github.com/angular/angular-seed) est structu
 Le contrôleur initialisera les données du modèle. Ce sera un point à revoir, mais pour l'instant je croise des exemples de service, de factories, de provider et tout cas n'est pas très clair. En plus, les implémentations ne sont pas directement réutilisables car je n'ai pas de service.
 
 
-## La présentation HTML
 
 Angular fourni des directives qui permettent de composer facilement un tableau. *ng-repeat* permet de déclarer un itérateur utilisé sur chaque ligne lorsque l'on utilise *brick*. 
 
@@ -28,7 +27,7 @@ Angular fourni des directives qui permettent de composer facilement un tableau. 
 ```
 La notation {{ }} permet de substituer la valeur de la valeur de la variable. 
 
-La variable brickList est dans le scope de l'application définie dans le body et ce fragment est géré par le contrôleur nommé bricksController.
+La variable brickList est dans le scope de l'application *BrickInventoryApp* définie dans le body et ce fragment est géré par le contrôleur nommé *bricksController*.
 
 ```html
 <body ng-app="BrickInventoryApp" ng-controller="bricksController" >
@@ -66,9 +65,19 @@ angular.module('BrickInventoryApp.controllers', [])
 });
 ```
 
-Ce contrôleur pour le moment se contente initialiser la variable brickList utilisé dans l'itération. Le $scope est passé par injection de dépendance au moment de l'initialisation du contrôleur.
+Ce contrôleur pour le moment se contente d'initialiser la variable brickList utilisé dans l'itération. Le $scope est passé par injection de dépendance au moment de l'initialisation du contrôleur.
 
+A noter, il faut quand même indiquer les fichier à charger pour rendre la page HTML.
 
+```html
+  </table>
+  <script src="bower_components/angular/angular.js"></script>
+  <script src="bower_components/angular-route/angular-route.js"></script>
+  <script src="app.js"></script>
+  <script src="controllers.js"></script>
+</body>
+</html>
+```
 
 
 ## La vue HTML complète
@@ -93,4 +102,35 @@ Ce contrôleur pour le moment se contente initialiser la variable brickList util
 </html>
 ```
 
+## Et le résultat
+
 [[images/app-j1-v1.png]]
+
+Bon c'est vrai c'est assez moche sans le CSS. Mais avec un peu de CSS ça rendra un peu mieux.
+
+## Le même en plus joli
+
+Les images proviennent du site [BrickLink](http://www.bricklink.com/catalogItemInv.asp?S=9580-1). C'est aussi sur ce site que la description du set a été téléchargée. Les images sont ajoutées dans le dossier images et l'arborescence ressemble maintenant à ce qui suit. 
+
+[[images/dir-structure-j1-v1.png]]
+
+Pour améliorer l'apparence une feuille de style est ajoutée, ainsi qu'un header en haut de page et la bonne classe sur la table.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Brick Inventory</title>
+    <link href="http://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body ng-app="BrickInventoryApp" ng-controller="bricksController" >
+    <div class="panel panel-default">
+        <div class="panel-heading">Brick Inventory</div>
+ 
+  <table class="table">
+```
+
+[[images/app-j1-v2.png]]
+
+A noter, il faut redémarrer le serveur quand on change le code Javascript (Ctrl-C puis relancer) mais les changements du code HTML peuvent se faire à chaud.
