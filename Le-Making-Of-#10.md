@@ -1,5 +1,7 @@
 # Jour2, Les couleurs
 
+Le principe est assez voisin de celui des formes. Les difficultées sont causées par le mapping entre les codes couleurs que j'ai dans le référentiel, et les noms de couleur que j'affiche pour l'utilisateur.
+
 
     <tbody>
       <tr ng-repeat="brick in bricksList" ng-show="(brick.show && brick.colorFilter && brick.shapeFilter)">
@@ -8,9 +10,9 @@
 	    <td>{{brick.itemId}}</td>
 	    <td>{{brick.itemType}}</td>
 	    <td>{{brick.groupName}}</td>
-        <td>{{brick.colorName}}</td>
-        <td>{{brick.itemName}}</td>
-        <td>{{brick.count}}/{{brick.quantity}} </td>
+            <td>{{brick.colorName}}</td>
+            <td>{{brick.itemName}}</td>
+            <td>{{brick.count}}/{{brick.quantity}} </td>
 	    <td><button class="btn btn-default" ng-click="found(brick)">Found</button></td>
       </tr>
     </tbody>
