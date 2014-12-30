@@ -10,11 +10,12 @@ L'application
 
 Donc voilà au travail. L'interface peut être faite simplement en Angular JS. C'est un bon moyen de s'y mettre. Pas besoin de base de données, le but est simplement de compter les pièces.
 
-Ce making off est un journal de bord, mais il peut aussi être une sorte de tutorial de démarrage pour débutant. Il n'a pas vocation a être maintenu, c'est une expérience faite avec les versions des outils en décembre 2014.
+Ce making off est un journal de bord, mais il peut aussi être une sorte de tutorial de démarrage pour débutant. Il n'a pas vocation a être maintenu et il utilise les versions des outils en décembre 2014.
 
 L'hypothèse que je prend est celle de mon expérience : 
 - une vague idée de comment fonctionne AngularJS
-- une connaissance superficielle de Javascript
+- une connaissance superficielle de Javascript 
+- un peu de pratique de HTML et de framework type Struts ou JSF qui structurent  
 - pas de pratique de l'environnement Node
 - développement dans une VM sous Linux en local sur ma machine 
 
