@@ -146,6 +146,6 @@ Pour améliorer l'apparence une feuille de style est ajoutée, ainsi qu'un heade
   <table class="table">
 ```
 
-[[images/app-j1-v2.png]]
+[[images/app-j1-v1-CSS.png]]
 
 A noter, il faut redémarrer le serveur quand on change le code Javascript (Ctrl-C puis relancer) mais les changements du code HTML peuvent se faire à chaud.
