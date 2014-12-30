@@ -76,3 +76,5 @@ En revanche, le debug a été une vrai galère. Il n'y a pas de compilation. La 
 Au bout d'un moment, on fini par comprendre que ça, ça veut dire que ça ne compile pas ... quelque part.
 
 L'étape suivante sera la finalisation de l'environnement pour pouvoir faire des tests unitaires et sécuriser le code. Au moins le test unitaire indique où ça ne compile pas. L'autre objectif est de comprendre la partie factory/service.
+
+[Page Suivante](https://github.com/cfalguiere/BrickInventory/wiki/Le-Making-Of-%236)
