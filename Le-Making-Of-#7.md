@@ -121,7 +121,7 @@ Allez s'il te plait je voudrait bien voir un test marcher d'ici ce soir ...
 
 [[images/j2/test-fail-module-not-found.png]]
 
-Si, si, le test échoue, ça veut dire que le test a été lancé !!!
+Si, si, ça marche. Le test échoue, ça veut dire que le test a été lancé !!!
 
 Bizarrement, je n'ai rien installé pour utiliser PhantomJS, il a l'air de venir avec Firefox. 
 
