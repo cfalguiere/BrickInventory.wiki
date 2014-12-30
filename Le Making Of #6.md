@@ -93,12 +93,12 @@ angular.module('BrickInventoryApp.factories', [])
       };
     }
     
-    brickList.push(buildBrick(9581-1", "WeDo Robotics USB Hub", 1, 0));
-    brickList.push(buildBrick(9583-1", "WeDo Robotics Motion Sensor", 1, 0));
-    brickList.push(buildBrick(9584-1", "WeDo Robotics Tilt Sensor",	1, 0));
-    brickList.push(buildBrick(970c00", "Hips and Legs",	1, 88));
-    brickList.push(buildBrick(3010", "Brick 1 x 4",	2, 5));
-    brickList.push(buildBrick(3003", "Brick 2 x 2", 2, 5));
+    brickList.push(buildBrick("9581-1", "WeDo Robotics USB Hub", 1, 0));
+    brickList.push(buildBrick("9583-1", "WeDo Robotics Motion Sensor", 1, 0));
+    brickList.push(buildBrick("9584-1", "WeDo Robotics Tilt Sensor",	1, 0));
+    brickList.push(buildBrick("970c00", "Hips and Legs",	1, 88));
+    brickList.push(buildBrick("3010", "Brick 1 x 4",	2, 5));
+    brickList.push(buildBrick("3003", "Brick 2 x 2", 2, 5));
     
     return brickList;
 });
@@ -133,21 +133,9 @@ On passe forcément pas une période ça :
 
 [[images/app-j1-v2-fail.png]]
 
+Comme il n'y a pas beaucoup de code, on arrive par élimination à trouver le point où le javascript a planté mais ça reste quand même un peu barbant. Prochaine étape, faire marcher les tests.
 
+Et finalement la même chose qu'avant ... mais c'était le but du refactoring.
 
-----
+[[images/app-j2-v1-fail.png]]
 
-
-Au passage tout pb genere le warning node 
-
-déplacement du repo de briques dans une factory
-
-bouton reset count
-
-test u
-
-filtre sur les formes
-
-gestion du nom des couleurs dans un service 
-
-filtre sur les couleurs 
