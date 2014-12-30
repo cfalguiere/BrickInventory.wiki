@@ -61,3 +61,5 @@ sudo npm install -g bower
 Si vous avez copié le projet BrickInventory, ces commandes se trouvent dans un script nommé install-env.bash.  Le script est lancé automatiquement lors de la création de la VM.
 
 TODO provisionner shell
+
+[Page Suivante](https://github.com/cfalguiere/BrickInventory/wiki/Le-Making-Of-%233)
