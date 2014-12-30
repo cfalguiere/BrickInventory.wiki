@@ -1,4 +1,4 @@
-This page explains how the download the projet and setup the vagrant box with the dev environment.
+This page explains how to download the projet and setup the vagrant box with the dev environment.
 
 ## Prerequisites
 
