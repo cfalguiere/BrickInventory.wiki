@@ -20,7 +20,7 @@ $ vagrant up
 ```
 Wait until everything is downloaded
 
-If Vagrant compains about port 8000 being alread in use, change the port 8000 forwarding in Vagrantfile 
+If Vagrant compains about port 8000 being already in use, change the port 8000 forwarding in Vagrantfile 
 
 For instance   
 ```bash
