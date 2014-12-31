@@ -33,6 +33,7 @@ Si vous changez la configuration après un premier démarrage, pensez à arrête
 
 Si vous avez fait tout ça, normalement vous avez une VM démarrée et vous êtes connectés dessus en ssh, prêts à installer les outils.
 
-&nbsp;
+&nbsp; 
 
-Voir la suite
+[[Voir la suite|LeMakingOf J1#7 Installer l'outillage]]
+
