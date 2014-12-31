@@ -22,7 +22,9 @@ Angular fourni des directives qui permettent de composer facilement un tableau.
 
 La notation {{ }} permet de substituer la valeur de la variable et on pourra insérer facilement un des attributes de 'brick' dans chaque colonne.
 
-[[images/design-V1.png]]
+[[images/design-v1.png]]
+
+&nbsp;
 
 La vue est associée à une application et un contrôleur dans le body par 'ng-app' et 'ng-controller'.
 
@@ -39,7 +41,9 @@ La vue est associée à une application et un contrôleur dans le body par 'ng-a
   </table>
 ```
 
-C'est ce qui va permettre de retrouver la variable bricksList  dans le scope de l'application *BrickInventoryApp* et de gérer les interactions avec le contrôleur plus tard.
+C'est ce qui va permettre de retrouver la variable *bricksList*  dans le scope de l'application *BrickInventoryApp* et de gérer les interactions avec le contrôleur plus tard.
+
+&nbsp;
 
 Maintenant qu'on a la vue, passons à notre contrôleur.
 

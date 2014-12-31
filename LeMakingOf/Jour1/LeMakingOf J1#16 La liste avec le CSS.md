@@ -33,12 +33,16 @@ Le résultat est un plus pro, en tout cas c'est un bon début.
 
 [[images/app-j1-v1-with-CSS.png]]
 
-&nsbsp;
+&nbsp;
 
 Je n'ai pas parlé jusqu'à présent de la façon de faire le rendu. 
 
 Les changements du code HTML peuvent se faire à chaud avec un simple rechargement de la page dans le navigateur.
 
 En revanche, il faut redémarrer le serveur quand on change le code Javascript (Ctrl-C puis relancer) mais c'est rapide.
+
+&nbsp;
+
+Maintenant qu'on a une liste, on peut passer à la feature numéro 2 permettre de séleection un élement dans la liste pour incrémenter le compteur.
 
 TODO page suivante
