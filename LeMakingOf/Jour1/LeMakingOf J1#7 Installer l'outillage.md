@@ -32,7 +32,7 @@ sudo npm install -g bower
 L'ajout de nodejs-legacy corrige un problème sur certaines plafes-formes. La raison du nodejs-legacy est expliqué dans les pages suivantes.
 
 
-Si vous avez copié le projet BrickInventory, ces commandes se trouvent dans un script finalisé nommé [install-env.bash](https://github.com/cfalguiere/BrickInventory/blob/master/install-env.bash).  Le script est lancé automatiquement lors de la création de la VM car il est inclus dans le Vagrantfile. Si vous lancez 'vagrant up', la VM sera crée et l'outillage sera installé dans le même temps. 
+Si vous avez copié le projet [BrickInventory](https://github.com/cfalguiere/BrickInventory), ces commandes se trouvent dans un script finalisé nommé [install-env.bash](https://github.com/cfalguiere/BrickInventory/blob/master/install-env.bash).  Le script est lancé automatiquement lors de la création de la VM car il est inclus dans le Vagrantfile. Si vous lancez 'vagrant up', la VM sera crée et l'outillage sera installé dans le même temps. 
 
 &nbsp;
 

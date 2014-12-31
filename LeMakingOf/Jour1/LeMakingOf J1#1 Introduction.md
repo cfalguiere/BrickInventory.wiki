@@ -17,7 +17,7 @@ La galère c'est de chercher une pièce précise et de les compter. Si je pouvai
 C'est un bon cas d'usage pour se mettre à AngularJS :
 
 - un point de départ assez simple  mono-page avec une interface minimaliste qui permet d'avoir quelque chose en place rapidement
-- des possibilité d'extension sur un peu ce qu'on veut : prise en compte d'autres types de kits comme Mindstorms, appel de service, responsive design desktop/mobile, gestion de la réappro des pièces manquantes ...   
+- des possibilité d'extension sur un peu ce qu'on veut : prise en compte d'autres types de kits comme Mindstorms, appel de service, responsive design desktop/mobile, gestion de la réappro des pièces manquantes, déploiement avec docker ...   
 - Pas besoin de base de données dans un premier temps car le but est simplement de compter les pièces. ça simplifie les premiers déploiements
 
 &nbsp;
