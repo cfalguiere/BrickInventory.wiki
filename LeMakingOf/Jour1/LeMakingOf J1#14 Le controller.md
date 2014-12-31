@@ -28,7 +28,6 @@ function($scope) { ... }
 
 Tout est prêt pour le montage.
 
-TODO voir la suite
-
+[[Lire la suite|LeMakingOf J1#15 La liste de briques]]
 
 

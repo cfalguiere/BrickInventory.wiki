@@ -28,5 +28,5 @@ A noter, c'est de l'Angular 1.
 
 Donc voilà au travail. Vous me suivez ?
 
-[[Voir la suite|LeMakingOf J1#02 Objectif]]
+[[Lire la suite|LeMakingOf J1#02 Objectif]]
 

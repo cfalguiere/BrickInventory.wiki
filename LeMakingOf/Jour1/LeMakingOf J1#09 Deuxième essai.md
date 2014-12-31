@@ -34,4 +34,4 @@ TODO schéma du forward
 
 Un reload de la configuration de la VM et on y retourne.
 
-[[Voir la suite|LeMakingOf J1#10 Enfin une page]]
+[[Lire la suite|LeMakingOf J1#10 Enfin une page]]

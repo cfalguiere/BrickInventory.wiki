@@ -44,3 +44,5 @@ Et voilà le résultat.
 [[images/app-j1-v1.png]]
 
 Bon c'est vrai c'est assez moche sans le CSS et sans les images. Chaque chose en son temps.
+
+[[Lire la suite|LeMakingOf J1#16 La liste avec le CSS]]

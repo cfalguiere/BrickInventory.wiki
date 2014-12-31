@@ -14,6 +14,6 @@ Attention à ne pas copier le dossier .git d'angular-seed si vous clonez.
 
 Passons à la création de la VM
 
-[[Voir la suite|LeMakingOf J1#06 Créer la vm]]
+[[Lire la suite|LeMakingOf J1#06 Créer la vm]]
 
 

@@ -68,4 +68,4 @@ A noter, il faut indiquer les fichiers à charger en ressource de la page HTML.
 
 Voilà pour la structure, passons à la création de lotre table de briques.
 
-TODO ajouter page suivante
+[[Lire la suite|LeMakingOf J1#13 Aligner les briques]]

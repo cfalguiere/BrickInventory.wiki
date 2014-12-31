@@ -35,5 +35,5 @@ Si vous avez fait tout ça, normalement vous avez une VM démarrée et vous ête
 
 &nbsp; 
 
-[[Voir la suite|LeMakingOf J1#07 Installer l'outillage]]
+[[Lire la suite|LeMakingOf J1#07 Installer l'outillage]]
 

@@ -44,4 +44,4 @@ sudo apt-get install -y node-legacy
 ```
 
 
-[[Voir la suite|LeMakingOf J1#09 Deuxième essai]]
+[[Lire la suite|LeMakingOf J1#09 Deuxième essai]]

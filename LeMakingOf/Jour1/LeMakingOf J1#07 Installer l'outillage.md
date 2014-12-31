@@ -40,4 +40,4 @@ Avant d'en arriver là, j'ai installé manuellement.
 
 &nbsp;
 
-[[Voir la suite|LeMakingOf J1#08 Hello NodeJS]]
+[[Lire la suite|LeMakingOf J1#08 Hello NodeJS]]

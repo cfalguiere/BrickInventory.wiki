@@ -1,4 +1,4 @@
-Jour 1, aligner des briques
+# Jour 1, aligner les briques
 
 Faire des tableaux c'est souvent un peu laborieux. Et là j'ai eu une vrai bonne surprise. Tout ça a marché en 2 mn.
 
@@ -43,4 +43,4 @@ C'est ce qui va permettre de retrouver la variable bricksList  dans le scope de 
 
 Maintenant qu'on a la vue, passons à notre contrôleur.
 
-TODO la suite
+[[Lire la suite|LeMakingOf J1#14 Le controller]]

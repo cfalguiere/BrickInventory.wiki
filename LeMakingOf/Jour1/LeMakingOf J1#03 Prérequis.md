@@ -54,6 +54,6 @@ Si vous voulez découvrir les premiers pas avec AngularJS, le parcours commence 
 
 &nbsp;
 
-[[Voir la suite|LeMakingOf J1#04 IDE ou pas]]
+[[Lire la suite|LeMakingOf J1#04 IDE ou pas]]
 
 

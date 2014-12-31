@@ -50,4 +50,4 @@ Je n'ai jamais été aussi contante de voir une page aussi moche.
 
 L'avantage avec les squelettes moches au départ, c'est qu'on améliore forcément le résultat.
 
-TODO page suivante
+[[Lire la suite|LeMakingOf J1#11 Hello AngularJS]]

@@ -22,6 +22,6 @@ L'objectif ressemble à ça
 
 Tout d'abord voyons comment les différents composants s'assemblent.
 
-TODO page suivante
+[[Lire la suite|LeMakingOf J1#12 Les modules]]
 
 
