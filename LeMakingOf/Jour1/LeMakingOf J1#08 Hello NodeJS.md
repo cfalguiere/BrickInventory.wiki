@@ -43,6 +43,5 @@ OK je lance l'installation du contournement et pause.
 sudo apt-get install -y node-legacy
 ```
 
-&nbsp;
 
 [[Voir la suite|LeMakingOf J1#09 Deuxième essai]]

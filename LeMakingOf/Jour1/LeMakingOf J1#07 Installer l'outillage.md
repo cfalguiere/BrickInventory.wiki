@@ -38,6 +38,6 @@ Si vous avez copié le projet [BrickInventory](https://github.com/cfalguiere/Bri
 
 Avant d'en arriver là, j'ai installé manuellement.
 
-&nsbsp;
+&nbsp;
 
 [[Voir la suite|LeMakingOf J1#08 Hello NodeJS]]
