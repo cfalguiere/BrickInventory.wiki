@@ -1,4 +1,4 @@
-Jour 1, enfin une page
+# Jour 1, enfin une page
 
 Après un reload, Vagrant a fait un peu de magie pour que le port 8000 du guest apparaisse comme le port 8000 de l'hôte. Donc, en principe, la requête http://localhost:8000/app/index.html marche dans un navigateur sur l'hôte. 
 
@@ -11,6 +11,8 @@ L'echo du *npm start* ci-dessous montre que le http-server (le module npm qui es
 [[images/screenshot-npm-start.png]]
 
 Cela signifie qu'il n'écoute que les requêtes entrantes arrivant sur localhost. Mais dans notre VM, l'interface sur laquelle arrivent les requêtes est eth0, et pas localhost.
+
+TODO schéma des interfaces et ifconfig
 
 &nbsp;
 
@@ -42,8 +44,10 @@ Et Voilà !
 
 [[images/app-exemple.png]]
 
+Je n'ai jamais été aussi contante de voir une page aussi moche.
+
 &nbsp;
 
-Je n'ai jamais été aussi contante de voir une page aussi moche.
+L'avantage avec les squelettes moches au départ, c'est qu'on améliore forcément le résultat.
 
 TODO page suivante

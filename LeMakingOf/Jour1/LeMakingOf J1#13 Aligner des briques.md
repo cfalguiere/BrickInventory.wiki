@@ -1,0 +1,46 @@
+Jour 1, aligner des briques
+
+Faire des tableaux c'est souvent un peu laborieux. Et là j'ai eu une vrai bonne surprise. Tout ça a marché en 2 mn.
+
+&nbsp;
+
+Angular fourni des directives qui permettent de composer facilement un tableau. 
+
+*ng-repeat* permet de déclarer un itérateur utilisé sur chaque ligne lorsque l'on utilise *brick*. Ici l'itérateur fourni chaque élément de la liste 'bricksList' sous le nom brick.
+
+```html
+  <table>
+    <tbody>
+      <tr ng-repeat="brick in bricksList">
+        <td><img src="img/bricks/{{brick.itemId}}.gif" /></td>
+        <td>{{brick.itemName}}</td>
+        <td>{{brick.quantity}} </td>
+      </tr>
+    </tbody>
+  </table>
+```
+
+La notation {{ }} permet de substituer la valeur de la variable et on pourra insérer facilement un des attributes de 'brick' dans chaque colonne.
+
+[[images/design-V1.png]]
+
+La vue est associée à une application et un contrôleur dans le body par 'ng-app' et 'ng-controller'.
+
+
+```html
+<body ng-app="BrickInventoryApp" ng-controller="bricksController" >
+ <table class="table">
+      <tr ng-repeat="brick in bricksList">
+        <td><img src="img/bricks/{{brick.itemId}}.gif" /></td>
+        <td>{{brick.itemName}}</td>
+        <td>{{brick.quantity}} </td>
+      </tr>
+    </tbody>
+  </table>
+```
+
+C'est ce qui va permettre de retrouver la variable bricksList  dans le scope de l'application *BrickInventoryApp* et de gérer les interactions avec le contrôleur plus tard.
+
+Maintenant qu'on a la vue, passons à notre contrôleur.
+
+TODO la suite

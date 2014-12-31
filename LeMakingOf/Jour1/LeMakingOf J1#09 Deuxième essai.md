@@ -16,7 +16,7 @@ Mais on avance, le serveur est bien démarré, et une requête avec *curl* montr
 
 &nbsp;
 
-Le premier problème est le serveur HTTP tourne dans la VM. La configuration réseau que l'on utilise (le NAT utilisé par défaut par Vagrant) permet de sortir vers Internet, mais ne permet pas d'entrer sauf spécifiquement sur le port SSH pour que l'on puisse se connecter avec vagrant ssh.
+Le premier problème est que le serveur HTTP tourne dans la VM. La configuration réseau que l'on utilise (le NAT utilisé par défaut par Vagrant) permet de sortir vers Internet, mais ne permet pas d'entrer sauf spécifiquement sur le port SSH pour que l'on puisse se connecter avec vagrant ssh.
 
 On voit sur le log de démarrage de vagrant up que le port SSH (22) est forwardé sur le port 2200.
 
@@ -27,6 +27,8 @@ Nous allons faire pareil en changeant la configuration dans le Vagrantfile. Comm
 ```
 config.vm.network "forwarded_port", guest: 8000, host: 8000
 ```
+
+TODO schéma du forward
 
 &nbsp;
 

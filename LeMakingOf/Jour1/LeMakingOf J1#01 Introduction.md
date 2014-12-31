@@ -1,4 +1,4 @@
-# Le Making Of
+# Jour 1, le projet
 
 &nbsp;
 
