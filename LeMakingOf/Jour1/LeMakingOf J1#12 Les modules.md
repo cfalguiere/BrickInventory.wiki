@@ -66,6 +66,8 @@ A noter, il faut indiquer les fichiers à charger en ressource de la page HTML.
 </html>
 ```
 
-Voilà pour la structure, passons à la création de lotre table de briques.
+&nbsp;
+
+Voilà pour la structure, passons à la création de notre table de briques.
 
 [[Lire la suite|LeMakingOf J1#13 Aligner les briques]]
