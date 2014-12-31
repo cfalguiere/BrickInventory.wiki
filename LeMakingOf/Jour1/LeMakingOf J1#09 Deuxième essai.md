@@ -4,9 +4,10 @@ Après une tasse de thé, l'installation du contournement, et le téléchargemen
 
 Sauf que non !
 
+Le serveur a bien démarré.
 [[images/screenshot-npm-start.png]]
 
-
+Mais depuis le navigateur sur l'hôte j'ai ça.
 [[images/app-not-reachable.png]]
 
 &nbsp;
