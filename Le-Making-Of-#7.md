@@ -9,7 +9,7 @@ Lancons ça pour voir.
 
 La suite de test se lance avec *'npm test'*.
 
-[[images/j2/karma-fail.png]]
+[[images/karma-fail.png]]
 
 Bon OK, ça plante parce qu'il ne trouve pas Chrome. La configuration Karma suppose que l'on va faire des tests d'IHM et s'appuie sur Chrome. Pour l'instant je n'en ai pas besoin. Pourquoi pas l'enlever ?
 
@@ -73,7 +73,7 @@ Est ce ça change quelque chose ?
 
 Non, preuve à l'appui. Il a l'air d'attendre quelque chose.
 
-[[images/j2/test-without-browser.png]]
+[[images/test-without-browser.png]]
 
 En fait il faut un browser. Soit, je peux comprendre que le moteur Javascript soit dans un browser.
 
@@ -119,7 +119,7 @@ Allez s'il te plait je voudrait bien voir un test marcher d'ici ce soir ...
 
 ça marche !!! 
 
-[[images/j2/test-fail-module-not-found.png]]
+[[images/test-fail-module-not-found.png]]
 
 Si, si, ça marche. Le test échoue, ça veut dire que le test a été lancé !!!
 

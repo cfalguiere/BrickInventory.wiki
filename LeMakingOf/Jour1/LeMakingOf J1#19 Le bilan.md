@@ -5,9 +5,11 @@ A la fin de cette après midi, j'ai validé que je pouvais faire ce que je voula
 
 L'environnement a été un peu pénible a mettre en place, mais finalement il se fait oublier.
 
+L'API Angular est pratique, c'est agréable à utilsier.
+
 &nbsp;
 
-En revanche, le debug a été une vrai galère. Il n'y a pas de compilation. La moindre virgule oubliée dans une liste génère une erreur de compilation du javascript et ça :
+En revanche, le debug a été une vrai galère. C'est du Javascript, il n'y a pas de compilation. La moindre virgule oubliée dans une liste génère une erreur de compilation du javascript et ça :
 
 [[images/app-j1-v2-fail.png]]
 

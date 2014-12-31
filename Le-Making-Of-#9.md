@@ -85,7 +85,7 @@ angular.module('BrickInventoryApp', [
 ```
 
 Mon test doit passer maintenant. Et oui ! 
-[[images/j2/test-success-j2-v2.png]]
+[[imagestest-success-j2-v2.png]]
 
 Au passage, je n'ai pas compris pourquoi j'ai toujours 3 test en plus depuis le début. Si quelqu'un sait me dire, n'hésitez pas ...
 
@@ -127,7 +127,7 @@ angular.module('BrickInventoryApp.factories', [])
 
 On a maintenant une nouvelle colonne affichant la forme de la brique.
 
-[[images/j2/app-j2-v2.png]]
+[[images/app-j2-v2.png]]
 
 ## Le filtre
 
@@ -254,7 +254,7 @@ Il y a maintenant une double condition à l'affichage : show et shapeFilter doiv
     </tbody>
 ```
 
-[[images/j2/app-j2-v3.png]]
+[[images/app-j2-v3.png]]
 
 
 

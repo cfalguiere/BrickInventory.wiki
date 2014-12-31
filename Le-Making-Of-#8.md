@@ -1,8 +1,8 @@
-Jour2, Le test unitaire Reloaded
+# Jour 2, Le test unitaire Reloaded
 
 Vous vous rappelez, le test est lancé mais échoue.
 
-[[images/j2/test-fail-module-not-found.png]]
+[[images/test-fail-module-not-found.png]]
 
 ## Et le test passa
 
@@ -33,11 +33,11 @@ Lorsque le fichier de test est avalué, app.js et les modules n'ont pas encore �
     ],
 ```
 
-[[images/j2/test-success.png]]
+[[images/test-success.png]]
 
 Au passage, en déplaçant les lignes un peu vite, j'ai noté un truc amusant. 
 
-[[images/j2/node-constant-warn.png]]
+[[images/node-constant-warn.png]]
 
 Quelle que soit l'erreur (ici une virgule mal placée dans le fichier de config) le même warning est affiché. Souvenez vous, celui du début qui indique que la commande 'node' est utilisée. En fait j'ai eu de la chance au début que le message soit pertinent dans ce cas là, vu que dans 99% des cas il ne l'est pas. Je suppose qu'à la longue on ne voit plus ce genre de chose, mais au début c'est déroutant.
 
@@ -76,7 +76,7 @@ Karma a un autotest. Dès que le code de test ou sous test change, les tests imp
 
 Bref, c'est un grand soulagement de ne plus avoir à deviner où j'ai laissé trainer une virgule et de pouvoir vérifier des étapes intermédiaires.
 
-[[images/j2/test-fail-parse.png]]
+[[images/test-fail-parse.png]]
 
 J'aurais bien encore un peu cassé le code, mais j'ai un outil à finir pour pouvoir ranger les kits Wedo. 
 
