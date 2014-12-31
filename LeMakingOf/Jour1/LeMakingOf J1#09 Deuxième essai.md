@@ -7,7 +7,7 @@ Sauf que non !
 [[images/screenshot-npm-start.png]]
 
 
-[[images/app-not-found.png]]
+[[images/app-not-reachable.png]]
 
 &nbsp;
 
