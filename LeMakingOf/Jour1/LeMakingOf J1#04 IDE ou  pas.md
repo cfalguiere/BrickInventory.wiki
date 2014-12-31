@@ -21,4 +21,4 @@ Le tutorial que j'ai utilisé comme base se trouve là [a-step-by-step-guide-to-
 
 Ce choix fait, on y va.
 
-[[Voir la suite|LeMakingOf J1#5 Créer le projet]]
+[[Voir la suite|LeMakingOf J1#05 Créer le projet]]

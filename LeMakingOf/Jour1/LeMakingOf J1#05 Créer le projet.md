@@ -16,6 +16,6 @@ Passons à la création de la VM
 
 &nbsp;
 
-[[Voir la suite|LeMakingOf J1#6 Créer la vm]]
+[[Voir la suite|LeMakingOf J1#06 Créer la vm]]
 
 
