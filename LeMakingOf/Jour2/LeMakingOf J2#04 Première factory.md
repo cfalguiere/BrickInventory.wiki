@@ -98,6 +98,6 @@ Et finalement la même chose qu'avant ... mais c'était le but du refactoring.
 
 [[images/app-j1-v2.png]]
 
-&nsbp;
+&nbsp;
 
 [[Lire la suite|LeMakingOf J2#05 Tests unitaires]]
