@@ -43,7 +43,9 @@ La fonction de filtrage est un peu compliquée, donc c'est un bon endroit pour t
 ```javascript
 describe('bricksController test', function(){
 
-        it('should set shapeFilter to true for each Brick and false for other shapes', inject(function($controller) {
+    beforeEach(module('BrickInventoryApp'));
+
+    it('should set shapeFilter to true for each Brick and false for other shapes', inject(function($controller) {
           var scope = {}
           var ctrl = $controller('bricksController', {$scope:scope});
           var bricksList = scope.bricksList;
@@ -51,10 +53,16 @@ describe('bricksController test', function(){
 
           expect(bricksList[0].shapeFilter).toBe( false);
           expect(bricksList[4].shapeFilter).toBe( true);
-        }))
+    }))
 
 });
 ```
+
+Notez que le pattern n'est pas tout à fait le même que pour le test de la factory. 
+
+On injecte l'application dans *beforeEach*. 
+Et dans *it* on n'injecte pas une instance du contrôleur mais la fonction $controller qui permettra de retrouver de créer un nouveau controlleur. Le scope est crée dans le test et peut donc être alimenté.
+Il n'est pas nécessaire de créer la factory et les services ils seront crées par l'injection de dépendance. C'est magique, et bien pratique.
 
 &nbsp;
 
