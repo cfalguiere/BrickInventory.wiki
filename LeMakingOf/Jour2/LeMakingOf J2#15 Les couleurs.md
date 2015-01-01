@@ -163,5 +163,5 @@ Voilà le résultat, avec la gestion des couleurs et des resets (dont je ne parl
 
 C'est l'heure du bilan jour 2.
 
-[[Lire la suite|LeMakingOf J216 Le bilan]]
+[[Lire la suite|LeMakingOf J2#16 Le bilan]]
 
