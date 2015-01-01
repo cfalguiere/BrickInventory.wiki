@@ -50,23 +50,63 @@ Pensez à injecter *colorsService*
 
 &nbsp;
 
-Le contrôleur fait compléter les couleurs en appelant colorsService.fillColorNames en lui passant les briques. J'aurai trouvé plus logique que la factory puisse faire traduire les couleurs mais je n'arrive pas à avoir colorsService dans les 2 composants. 
+La factory va ajouter un attribut colorName à la brique. Elle utilise *colorsService* pour déterminer le nom de la couleur.
+
+```javascript
+angular.module('BrickInventoryApp.factories', [])
+  .factory("bricksFactory", function(colorsService) {
+
+    var brickList = [];
+    
+    function buildBrick(typ, id, name, qty, colorId, groupName) {
+       var colorName = colorsService.getColorName(colorId);
+...
+```
+
+Pensez à injecter *colorsService* dans la factory et aussi dans sont test.
+
+```javascript
+    describe('when I call factory', function(){
+        beforeEach(module('BrickInventoryApp.services'));
+        beforeEach(module('BrickInventoryApp.factories'));
+        it('returns a list of 6 bricks with colorNames', inject(function(bricksFactory){
+
+           expect( bricksFactory[4].colorName ).toEqual( "Red" ) ;
+
+        }))
+    })
+```
 
 &nbsp;
 
 Le service dédié aux couleurs est ajouté dans le module *BrickInventoryApp.services*. Comme on a maintenant 2 services dans le même module, on ne peut pas créer le module à chaque fois. Sur le deuxième service module n'a qu'un paramètre et c'est un finder cette fois, il ne crée pas le module.
 
 ```javascript
-angular.module('BrickInventoryApp.services', []);
-  .bricksServicesModule.service("shapesService", function() {
+angular.module('BrickInventoryApp.services', [])
+  .service("shapesService", function() {
 ...
-}
+});
 
-angular.module('BrickInventoryApp.services');
+angular.module('BrickInventoryApp.services')
   .service("colorsService", function() {
      ...
-}
+});
 ```
+
+Comme c'est un builder, les ajouts de composants peuvent s'enchaîenr. On peut aussi écrire ça
+
+```javascript
+angular.module('BrickInventoryApp.services', [])
+  .service("shapesService", function() {
+...
+})
+
+  .service("colorsService", function() {
+     ...
+});
+```
+
+
 
 &nbsp;
 

@@ -24,7 +24,7 @@ Les directives fournies (les ng- ) sont pratiques et ont l'avantage sur les tag-
 
 La notion de module est intéressante pour la structuration du code et l'injection de dépendance simplifie beaucoup les initialisations. C'est magiques, comme toutes les injections de dépendances. Comment a t'on pu vivre sans ? 
 
-J'ai utilisé quelques concepts de base d'Angular mais il reste des points que j'ai ignoré, par exemple les vues, les directives custom et celà sera surement l'objectifs des refactoring à venir.
+J'ai utilisé quelques concepts de base d'Angular mais il reste des points que j'ai ignoré, par exemple les vues, les directives custom, les routes et celà sera surement l'objectifs des refactoring à venir.
 
 Je n'ai pas non plus utilisé de service externe, de source de données ou de mécanisme asynchrone. A tester sur des évolutions futures.
 
