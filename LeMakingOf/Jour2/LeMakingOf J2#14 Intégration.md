@@ -18,6 +18,8 @@ describe('bricksController test', function(){
 ...
 ```
 
+&nbsp;
+
 Le code du contrôleur est modifié pour intégrer l'appel au service
 
 ```javascript
@@ -30,6 +32,8 @@ angular.module('BrickInventoryApp.controllers', [])
 ...
 ```
 Notez que shapeService est injecté dans le contrôleur grâce à la déclaration sur la deuxième ligne
+
+&nbsp;
 
 La prochaine étape est de faire à peu près la même chose pour la gestion des couleurs. 
 
