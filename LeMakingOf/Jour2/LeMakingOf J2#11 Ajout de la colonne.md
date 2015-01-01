@@ -17,6 +17,8 @@ La table doit maintenant avoir une colonne supplémentaire pour afficher la form
     </tbody>
 ```
 
+&nbsp;
+
 Et il faut pour ça que la liste soit initialisée avec un attribut 'groupName' dans la factory :
 
 ```javascript
@@ -38,6 +40,8 @@ angular.module('BrickInventoryApp.factories', [])
     brickList.push(buildBrick("9581-1", "WeDo Robotics USB Hub", 1, 0, "Robotics"));
 ...
 ```
+
+&nbsp;
 
 On a maintenant une nouvelle colonne affichant la forme de la brique.
 
