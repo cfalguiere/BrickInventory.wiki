@@ -20,4 +20,4 @@ Je vais avoir besoin
 
 On va commencer par écrire mettre en place le filtre sur une liste prédéfinie.
 
-[[Lire la suite|LeMakingOf J211 Ajout de la colonne]]
+[[Lire la suite|LeMakingOf J2#11 Ajout de la colonne]]
