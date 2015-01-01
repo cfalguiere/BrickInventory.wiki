@@ -93,6 +93,7 @@ Mon test doit passer maintenant.
 
 
 Et oui ! 
+
 [[images/test-success-j2-v2.png]]
 
 &nbsp;
