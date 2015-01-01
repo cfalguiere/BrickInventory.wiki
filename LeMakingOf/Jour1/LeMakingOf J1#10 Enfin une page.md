@@ -39,12 +39,29 @@ $ http-server -a $( hostname -I | cut -f1 -d' ')  -p 8000 -c-1
 
 &nbsp;
 
+J'ai trouvé plus l'endroit où *start* est défini. 
+
+angular-seed fourni un package.json qui contient cette définition :
+```
+...
+ "scripts": {
+	...
+    "prestart": "npm install",
+    "start": "http-server -a localhost -p 8000 -c-1",
+``` 
+Il suffit de changer la ligne start en "http-server -a $( hostname -I | cut -f1 -d' ')  -p 8000 -c-1" pour que npm start fonctionne dans la vm.
+
+&nbsp;
+
 
 Et Voilà !
 
 [[images/app-exemple.png]]
 
 Je n'ai jamais été aussi contante de voir une page aussi moche.
+
+&nbsp;
+
 
 &nbsp;
 

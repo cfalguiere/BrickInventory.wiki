@@ -1,4 +1,4 @@
-# Jour2, le bilan
+# Jour 2, le bilan
 
 Le bilan, de ces deux jours
 
