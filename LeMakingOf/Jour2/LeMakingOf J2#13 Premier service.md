@@ -1,4 +1,4 @@
-# Jour2, Le premier service
+# Jour 2, Le premier service
 
 
 Il reste un dernier point, calculer la liste des formes à partir de la liste des briques. 
@@ -72,6 +72,8 @@ angular.module('BrickInventoryApp', [
   'BrickInventoryApp.factories',
   'BrickInventoryApp.services'
 ]);
+``
+
 et le fichier dans les ressources.
 
 ```html
