@@ -72,7 +72,7 @@ angular.module('BrickInventoryApp', [
   'BrickInventoryApp.factories',
   'BrickInventoryApp.services'
 ]);
-``
+```
 
 et le fichier dans les ressources.
 
