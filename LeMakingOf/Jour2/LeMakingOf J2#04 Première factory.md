@@ -90,13 +90,13 @@ Une fonction utilitair *buildBrick* contruit chaque map. J'aurais pu faire un ob
 
 On passe forcément pas une période ça : 
 
-[[images/app-j1-v2-fail.png]]
+[[images/app-j1-v2-fail]]
 
 Comme il n'y a pas beaucoup de code, on peut  par élimination trouver le point où le javascript a planté mais ça reste quand même un peu barbant. Prochaine étape, faire marcher les tests.
 
 Et finalement la même chose qu'avant ... mais c'était le but du refactoring.
 
-[[images/app-j2-v1-fail.png]]
+[[images/app-j1-v2-]]
 
 &nsbp;
 
