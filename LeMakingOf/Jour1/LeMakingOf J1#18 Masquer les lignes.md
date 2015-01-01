@@ -39,7 +39,7 @@ Après un redémarrage, si on reclique sur la brique rouge qui est en 2 exemplai
 
 [[images/app-j1-v2-hidden-brick]]
 
-&nsbp;
+&nbsp;
 
 Fin de la première journée, c'est l'heure du bilan.
 
