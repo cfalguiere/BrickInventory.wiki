@@ -28,6 +28,7 @@ On va rajouter une barre de boutons en haut de la page. La balise HTML pour les 
                 </form>
             </div>
 ...
+```
 
 &nbsp;
 
