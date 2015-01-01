@@ -119,6 +119,8 @@ Dans la table, il y a maintenant une double condition à l'affichage : show et s
     </tbody>
 ```
 
+&nbsp;
+
 Et voilà 
 
 [[images/app-j2-v3.png]]
