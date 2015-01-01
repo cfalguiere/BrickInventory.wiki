@@ -37,7 +37,7 @@ angular.module('BrickInventoryApp.controllers', [])
 
 Après un redémarrage, si on reclique sur la brique rouge qui est en 2 exemplaires, elle disparaît de la liste.
 
-[[images/app-j1-v2-hidden-brick]]
+[[images/app-j1-v2-hidden-brick.png]]
 
 &nbsp;
 
