@@ -46,7 +46,8 @@ Si vous voulez rapidement récupérer l'environnement en état de marche, vous p
 
 Voir [[Setup]] pour plus d'information.
 
-En route.
+## En route
+
 Si vous voulez découvrir les premiers pas avec AngularJS, le parcours commence ici
 
 &nbsp;
