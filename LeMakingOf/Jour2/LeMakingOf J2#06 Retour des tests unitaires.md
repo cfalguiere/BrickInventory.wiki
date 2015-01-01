@@ -3,6 +3,12 @@
 
 Bon, après revue, c'est assez logique, les tests ne sont pas dans la liste des fichiers. On ajoute les tests de test/unit/ et mes fichiers app.js, controllers.js et factories.js de app/
 
+Le fichier de configuration de Karma fourni par angular-seed suit la convention qui est que les fichiers soient à côté des sources avec l'extension ..._test.js, et donc app/*.js suffit à la trouver.
+
+Je n'aime pas cette pratique pour plusiers raison. Il faudra filtrer les .js au moment du déploiement. Mais surtout ça rend les cas de tests très adhérents à la structure du code alors qu'ils sont censés décrire des features.
+
+J'ai crée un répertoire
+
 ```javascript
 // karma.conf.js
 ...
@@ -26,7 +32,7 @@ Allez dis, ils sont pas beaux mes fichiers de test ?
 
 En fait il **faut** un browser. Soit, je peux comprendre que le moteur Javascript soit géré par un browser.
 
-C'est juste que ça ne m'arrange pas. Je n'ai pas de couche graphique sur la VM. Ces VM sont en principe destinées à être serveur et n'installent pas tous les services d'un poste de travail. Je pourrai la lancer en GUI si besoin, même si ça ne m'arrange pas trop.
+C'est juste que ça ne m'arrange pas. Je n'ai pas de couche graphique sur la VM. Ces VMs sont en principe destinées à être serveur et n'installent pas tous les services d'un poste de travail. Je pourrai la lancer en GUI si besoin, même si ça ne m'arrange pas trop.
 
 Installons donc un browser.
 

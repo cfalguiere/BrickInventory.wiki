@@ -8,6 +8,8 @@ Lancons ça pour voir.
 
 La suite de test se lance avec *'npm test'*.
 
+Cette commande est définie dans le fichier *package.json* fourni par angular-seed et fait "karma start karma.conf.js". 
+
 [[images/karma-fail.png]]
 
 Bon OK, ça plante parce qu'il ne trouve pas Chrome. La configuration Karma suppose que l'on va faire des tests d'IHM et s'appuie sur Chrome. Pour l'instant je n'en ai pas besoin. Pourquoi pas l'enlever ?
