@@ -37,6 +37,7 @@ angular.module('BrickInventoryApp.factories', [])
     
     brickList.push(buildBrick("9581-1", "WeDo Robotics USB Hub", 1, 0, "Robotics"));
 ...
+```
 
 On a maintenant une nouvelle colonne affichant la forme de la brique.
 
