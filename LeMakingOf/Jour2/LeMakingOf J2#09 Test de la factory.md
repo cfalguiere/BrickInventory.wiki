@@ -44,4 +44,4 @@ Il me reste quelques points à régler, en particulier :
 - afficher les noms des couleurs
 - mettre en place des filtres
 
-[[Lire la suite|LeMakingOf J210 Les formes]]
+[[Lire la suite|LeMakingOf J2#10 Les formes]]
