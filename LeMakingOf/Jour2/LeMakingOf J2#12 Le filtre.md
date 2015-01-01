@@ -56,6 +56,8 @@ describe('bricksController test', function(){
 });
 ```
 
+&nbsp;
+
 Et l'ajout des attributs et de la fonction dans le code du contrôleur :
 
 ```javascript
