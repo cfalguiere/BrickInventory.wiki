@@ -13,6 +13,8 @@ Un colorFilter et colorName est ajouté sur la brique. L'indicateur de visibilit
             <td>{{brick.itemName}}</td>
 ```    
 
+&nbsp;
+
 Une autre liste déroulante est ajoutée dans la vue.
 
 ```
@@ -22,6 +24,8 @@ Une autre liste déroulante est ajoutée dans la vue.
                        <option value="">-- choose color --</>    
                    </select>
 ```
+
+&nbsp;
 
 Le contrôleur à une modification similaire à celle des formes.
 
