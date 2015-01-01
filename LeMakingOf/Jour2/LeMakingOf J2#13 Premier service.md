@@ -93,7 +93,9 @@ Mon test doit passer maintenant.
 
 
 Et oui ! 
-[[imagestest-success-j2-v2.png]]
+[[images/test-success-j2-v2.png]]
+
+&nbsp;
 
 Au passage, je n'ai pas compris pourquoi j'ai toujours 3 test en plus depuis le début. Si quelqu'un sait me dire, n'hésitez pas ...
 
