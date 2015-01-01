@@ -153,6 +153,8 @@ D'autres opérations utilitaires sont ajoutées pour la conversion des codes et 
     }
 ```
 
+&nbsp;
+
 Voilà le résultat, avec la gestion des couleurs et des resets (dont je ne parlerai pas pare qu'il n'y a pas grand chose à dire).
 
 [[images/app-final.png]]
