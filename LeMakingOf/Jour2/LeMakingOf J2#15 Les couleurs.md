@@ -50,24 +50,23 @@ Pensez à injecter *colorsService*
 
 &nbsp;
 
-La factory est également modifiée pour avoir accès à *colorsService* et pouvoir compléter les noms de couleur.
+Le contrôleur fait compléter les couleurs en appelant colorsService.fillColorNames en lui passant les briques. J'aurai trouvé plus logique que la factory puisse faire traduire les couleurs mais je n'arrive pas à avoir colorsService dans les 2 composants. 
 
 &nbsp;
 
-Le service dédié aux couleurs est ajouté dans le module *BrickInventoryApp.services*. Comme on a maintenant 2 services dans le même module, on ne peut pas créer le module à chaque fois. Il est donc placé dans une variable. 
-
+Le service dédié aux couleurs est ajouté dans le module *BrickInventoryApp.services*. Comme on a maintenant 2 services dans le même module, on ne peut pas créer le module à chaque fois. Sur le deuxième service module n'a qu'un paramètre et c'est un finder cette fois, il ne crée pas le module.
 
 ```javascript
-var bricksServicesModule = angular.module('BrickInventoryApp.services', []);
-
-bricksServicesModule.service("shapesService", function() {
+angular.module('BrickInventoryApp.services', []);
+  .bricksServicesModule.service("shapesService", function() {
 ...
 }
 
-```
-bricksServicesModule.service("colorsService", function() {
+angular.module('BrickInventoryApp.services');
+  .service("colorsService", function() {
      ...
 }
+```
 
 &nbsp;
 
