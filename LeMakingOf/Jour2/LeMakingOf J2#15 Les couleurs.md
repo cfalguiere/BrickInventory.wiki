@@ -1,4 +1,4 @@
-# Jour2, Les couleurs
+# Jour 2, Les couleurs
 
 Le principe de la gestion des couleurs est assez voisin de celui des formes. Les difficultées sont causées par le mapping entre les codes couleurs que j'ai dans le référentiel, et les noms de couleur que j'affiche pour l'utilisateur.
 
