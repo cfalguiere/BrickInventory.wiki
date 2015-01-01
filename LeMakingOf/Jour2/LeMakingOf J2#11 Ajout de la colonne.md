@@ -49,5 +49,5 @@ On a maintenant une nouvelle colonne affichant la forme de la brique.
 
 &nbsp;
 
-[[Lire la suite|LeMakingOf J2#12 TODO]]
+[[Lire la suite|LeMakingOf J2#12 Le filtre]]
 
