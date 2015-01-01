@@ -13,9 +13,6 @@ L'application  BrickInventoryApp est définie dans le fichier app.js qui est le 
 
 &nbsp;
 
-Le module des contrôleurs s'appelle 'BrickInventoryApp.controllers'. C'est la règle de nommage donnée par la plupart des exemples, le nom de l'application suivi d'un sous module.
-
-
 Le module est créé en utilisant la primitive *'module'* d'Angular comme ci-dessous :
 
 
@@ -31,8 +28,28 @@ angular.module('BrickInventoryApp.controllers', [])
 
 Le module contient des composants que l'on ajout par une fonction qui dépend du type de module, ici *'controller'*. On lui passe le nom sous lequel le contrôleur est déclaré et la fonction qui le crée. Le nom permettra de référencer le contrôleur depuis le reste du code, par exemple dans la vue. 
 
+
 &nbsp;
 
+Cette expression revient à écrire
+```javascript
+//créer un module 
+var brickInventoryAppControllerModule = angular.module('BrickInventoryApp.controllers', [])
+// créer la fonction contrôleur
+var bricksControllerFct = function($scope, bricksFactory) { ... }
+// enregistrer cette fonction comme contrôleur dans le module
+brickInventoryAppControllerModule.controller('bricksController', controllerFct)
+```
+&nbsp;
+
+Comme la fonction sera évaluée plus tard, bricksFactory dans la focntion est juste un nom de paramètre de la fonction. La factory sera crée par le système d'injection de dépendance au moment où quelqu'un en aura besoin, mise dans le contexte et injectée dans l'objet qui en aura besoin, ici le contrôleur. Ce sont les noms tels que 'BrickInventoryApp.controllers', 'bricksController' ou 'bricksFactory' qui permettent de retrouver les objets à injecter.
+
+Notez le plan de nommage qui est usuel dans les exemples
+- le module porte le nom de l'app + le type de composant, ici controller
+- le controleur s'appelle xController
+- je ne suis pas très sure de l'usage des minuscules/majuscules sur les noms de objets du contexte
+
+&nbsp;
 
 L'application  BrickInventoryApp est définie dans le fichier app.js qui est le point d'entrée pour Angular et elle doit lister les modules qui sont lui sont attachés. 
 

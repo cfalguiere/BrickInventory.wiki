@@ -21,5 +21,5 @@ L'étape suivante sera la finalisation de l'environnement pour pouvoir faire des
 
 L'autre objectif de demain est de comprendre la partie factory/service.
 
-TODO page suivante
+[[Lire la suite|LeMakingOf J2#01 Objectif]]
 

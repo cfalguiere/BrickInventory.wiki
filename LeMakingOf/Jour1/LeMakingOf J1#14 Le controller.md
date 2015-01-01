@@ -31,6 +31,7 @@ La variable $scope qui représente le modèle est passée par injection de dépe
 ```javascript
 function($scope) { ... }
 ```
+
 &nbsp;
 
 Tout est prêt pour le montage.
