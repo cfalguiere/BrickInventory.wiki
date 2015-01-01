@@ -96,7 +96,7 @@ Comme il n'y a pas beaucoup de code, on peut  par élimination trouver le point 
 
 Et finalement la même chose qu'avant ... mais c'était le but du refactoring.
 
-[[images/app-j1-v2-]]
+[[images/app-j1-v2]]
 
 &nsbp;
 
