@@ -2,7 +2,7 @@
 
 Quel est le problème avec les test unitaires ?
 
-Le socle vient avec un exemple de test dans e2e-tests qui utilise [Jasmine](http://jasmine.github.io/) dans e2e-tests/scenario.js, [Protractor](http://angular.github.io/protractor/#/) un outil de test d'IHM équivalent à Selenium  et une configuration pour [Karma](http://karma-runner.github.io/0.12/index.html) qui est un test runner.
+Le socle vient avec un exemple de test Jasmine, [Protractor](http://angular.github.io/protractor/#/) un outil de test d'IHM équivalent à Selenium  et une configuration pour [Karma](http://karma-runner.github.io/0.12/index.html) qui est un test runner.
 
 Lancons ça pour voir. 
 

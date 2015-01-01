@@ -24,13 +24,16 @@ angular.module('BrickInventoryApp.controllers', [])
 });
 ```
 
-Il se contente d'initialiser la variable *'bricksList'* utilisée dans lav vue. Plus tard, on lui ajoutera des opérations comme la prise en charge de la sélection d'une brique ou des filtres.
+Il se contente d'initialiser la variable *'bricksList'* utilisée dans la vue. Plus tard, on lui ajoutera des opérations comme la prise en charge de la sélection d'une brique ou des filtres.
 
-La variable $scope qui représente le modèle est passée par injection de dépendance au moment de l'initialisation du contrôleur. C'est pour ça que la fonction qui créer le contrôleur prend $scope en paramètre 
+La variable $scope qui représente le modèle est passée par injection de dépendance au moment de l'initialisation du contrôleur). 
 
 ```javascript
 function($scope) { ... }
 ```
+
+Ce scope est propre au contrôleur. 
+
 
 &nbsp;
 

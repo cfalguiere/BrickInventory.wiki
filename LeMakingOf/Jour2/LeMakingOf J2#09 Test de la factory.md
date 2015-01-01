@@ -19,7 +19,7 @@ describe('bricksFactory test', function(){
 
 });
 ```
-C'est du BDD, comme RSpec par exemple. Je vois vous renvoie à la documentation de [Jasmine](http://jasmine.github.io/2.0/introduction.html) si vous ne connaissez pas du tout. 
+C'est du BDD, comme RSpec par exemple. Je vois vous renvoie à la documentation de [Jasmine](http://jasmine.github.io/2.0/introduction.html) si vous ne connaissez pas du tout. La version utilisée ici est Jasmine 1.3.
 
 Les 'describe' décrivent des scopes des suites de test. La fonction 'It' declare un test particulier et il peut y avoir plusieurs fonctions de ce type dans le scope d'un bloc 'describe'. Dans la fonction 'It',  'expect' est l'assertion. 
 
