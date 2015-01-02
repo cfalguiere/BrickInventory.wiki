@@ -1,8 +1,10 @@
 Welcome to the BrickInventory wiki!
 
-This document explains how to setup the vm and run app and tests : 
+How to setup the vm and run app and tests : 
 
 [[Setup]]
 
-[[Le Making Of|LeMakingOf J1#01 Introduction]] (french)
+Give a try to Angular JS by rebuilding this app by yourself ... if you can read French. Some parts will be translated later.
+
+[[Le Making Of|LeMakingOf J1#01 Introduction]] 
 
