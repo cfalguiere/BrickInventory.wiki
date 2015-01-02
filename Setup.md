@@ -79,7 +79,7 @@ Hit CTRL-C to stop the server
 ```
 &nbsp;
 
-You may also want to change the command aliased by *start* in the file package.json located at the root of the projet and go on using *npm start*
+You may also want to change the command aliased by *start* or add a new comman *start-eth0* in the file package.json located at the root of the projet and go on using *npm start* or using *npm run start-eth0*.
 
 ## Visit the app
 
