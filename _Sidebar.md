@@ -1,4 +1,4 @@
-[demo|http://cfalguiere.github.io/Presentations/2014/DemoBrickInventory/index.html]
+[demo](http://cfalguiere.github.io/Presentations/2014/DemoBrickInventory/index.html)
 
 [[Setup]]
 
