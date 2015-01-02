@@ -4,6 +4,8 @@
 
 Après chaque session de [Devoxx4Kids](http://www.devoxx4kids.org/france/) avec des kits de robotique [Lego Wedo](http://www.devoxx4kids.org/france/ateliers/lego-wedo/) je dois ranger les kits car les boîtes ont été mélangées.
 
+[[images/bricks.jpg]]
+
 C'est une opération ennuyeuse : on prend la planche qui liste les pièces, on les cherche les pièces une par une dans un gros tas de pièces et on les range dans une boîte propre. Je fini toujours par me planter dans les comptes.
 
 &nbsp;
