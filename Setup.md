@@ -77,6 +77,9 @@ It should show the lines below (IP may be different on your box)
 Starting up http-server, serving ./ on: http://10.0.2.15:8000
 Hit CTRL-C to stop the server
 ```
+&nbsp;
+
+You may also want to change the command aliased by *start* in the file package.json located at the root of the projet and go on using *npm start*
 
 ## Visit the app
 
