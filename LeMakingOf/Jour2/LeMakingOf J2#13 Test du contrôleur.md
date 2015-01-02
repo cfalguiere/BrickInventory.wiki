@@ -55,6 +55,7 @@ describe('bricksController test', function(){
         }))
  
         it('should set all shapeFilters to true if unselected', function() {
+          scope.filterByShape("Brick");
           scope.filterByShape(null);
 
           var matches = bricksList.filter( function (element) { return element.shapeFilter == true } )
@@ -62,14 +63,16 @@ describe('bricksController test', function(){
           expect( matches.length ).toEqual( bricksList.length );
         })
         
-        it('should set shapeFilter to true for Brick and false for other shapes', function() {
+        it('should set shapeFilter to true for Brick and false for other shapes', inject(function($controller) {
           scope.filterByShape("Brick");
 
+          var hidden = bricksList.filter( function (element) { return element.shapeFilter == false } )
           var matches = bricksList.filter( function (element) { return element.shapeFilter == true } )
           expect(matches.length).toBe( 2 );
+          expect(hidden.length).toBe( 10 );
           expect(bricksList[4].shapeFilter).toBe( true );
           expect(bricksList[5].shapeFilter).toBe( true );
-        })
+        }))
     })
     ...
 ```
@@ -77,7 +80,34 @@ describe('bricksController test', function(){
 &nsp;
 
 
-Il manque juste un point : le mock de la factory. A ce point à chaque fois que je rajoute des briques dans la factoy, je dois modifier le test.
+Il manque juste un point : le mock de la factory qui initialise les briques. A ce point à chaque fois que je rajoute des briques dans la factoy, je dois modifier le test.
+
+ça peut être fait de manière très simple en remplaçant la valeur positionnée dans la scope par le contrôleur lorsqu'il appelle la facory.
+
+```javascript
+        beforeEach( inject(function($controller)  {
+          scope = {}
+          ctrl = $controller('bricksController', {$scope:scope});
+          scope.bricksList = [ { groupName:"Brick", shapeFilter:false }, 
+                               { groupName:"Robotics", shapeFilter:false },
+                               { groupName:"Gear", shapeFilter:false }, 
+                               { groupName:"Brick", shapeFilter:false },
+                               { groupName:"Axle", shapeFilter:false } 
+                             ]
+          bricksList = scope.bricksList
+        }))
+		...
+        it('should set shapeFilter to true for Brick and false for other shapes', inject(function($controller) {
+          scope.filterByShape("Brick");
+
+          var hidden = bricksList.filter( function (element) { return element.shapeFilter == false } )
+          var matches = bricksList.filter( function (element) { return element.shapeFilter == true } )
+          expect(matches.length).toBe( 2 );
+          expect(hidden.length).toBe( 3 );
+          expect(bricksList[0].shapeFilter).toBe( true );
+          expect(bricksList[3].shapeFilter).toBe( true );
+        }))
+```
 
 &nbsp;
 
