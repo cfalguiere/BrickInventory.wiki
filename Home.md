@@ -1,5 +1,10 @@
 Welcome to the BrickInventory wiki!
 
+
+Test the demo app
+
+[demo|http://cfalguiere.github.io/Presentations/2014/DemoBrickInventory/index.html]
+
 How to setup the vm and run app and tests : 
 
 [[Setup]]
