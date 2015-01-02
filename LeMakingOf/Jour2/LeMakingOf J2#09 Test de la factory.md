@@ -1,7 +1,7 @@
 # Jour 2, le test test de la factory 
 
 
-Le test unitaire s'assure que la liste est bien crée par la factory. Il y a probablement des tests plus intéressant mais le but est de faire marcher un test unitaire.
+Le test unitaire s'assure que la liste est bien crée par la factory. Il y a probablement des tests plus intéressants mais le but est de faire marcher un test unitaire.
 
 ```javascript
 'use strict';
@@ -19,13 +19,17 @@ describe('bricksFactory test', function(){
 
 });
 ```
-C'est du BDD, comme RSpec par exemple. Je vois vous renvoie à la documentation de [Jasmine](http://jasmine.github.io/2.0/introduction.html) si vous ne connaissez pas du tout. La version utilisée ici est Jasmine 1.3.
+C'est du BDD, comme RSpec par exemple. Je vous renvoie à la documentation de [Jasmine](http://jasmine.github.io/2.0/introduction.html) si vous ne connaissez pas du tout. La version utilisée ici est Jasmine 1.3.
 
-Les 'describe' décrivent des scopes des suites de test. La fonction 'It' declare un test particulier et il peut y avoir plusieurs fonctions de ce type dans le scope d'un bloc 'describe'. Dans la fonction 'It',  'expect' est l'assertion. 
+- 'describe' décrit des suites de test et sont utilisés pour organiser les tests par fonction ou composant. Les suites peuvent s'imbriquer.
+
+- 'it' décrit un test particulier, une spec.  Il peut y avoir plusieurs fonctions de ce type dans une suite.
+ 
+A noter, vous pouvez ignorer proprementt un test non codé ou problématique en utilisant xdescribe et xit.
 
 La partie importante pour tester des services ou des factories AngularJS est 
-- la déclaration du module pour l'ensemble des 'it' du bloc describe dans beforeEach 
-- et l'injection des variables par la fonction '[inject](https://docs.angularjs.org/api/ngMock/function/angular.mock.inject)'. 
+- la déclaration du module dans beforeEach 
+- et l'injection de dépendance par la fonction '[inject](https://docs.angularjs.org/api/ngMock/function/angular.mock.inject)'. 
 
 &nbsp;
 

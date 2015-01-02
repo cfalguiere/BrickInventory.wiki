@@ -84,7 +84,7 @@ angular.module('BrickInventoryApp.factories', [])
     return brickList;
 });
 ```
-Une fonction utilitair *buildBrick* contruit chaque map. J'aurais pu faire un objet Brick, mais je ne suis pas très à l'aise avec Javascript et pour l'instant ça ne me sert pas vraiment, donc faisons simple.
+Une fonction utilitaire *buildBrick* contruit chaque map. J'aurais pu faire un objet Brick, mais je ne suis pas très à l'aise avec Javascript et pour l'instant ça ne me sert pas vraiment, donc faisons simple.
 
 &nsbsp;
 

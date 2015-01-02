@@ -74,8 +74,10 @@ describe('bricksController test', function(){
     ...
 ```
 
+&nsp;
 
-Il manque juste un point le mock de la factory. A ce point à chaque fois que je rajoute des briques dans la factoy, je dois modifier le test.
+
+Il manque juste un point : le mock de la factory. A ce point à chaque fois que je rajoute des briques dans la factoy, je dois modifier le test.
 
 &nbsp;
 
