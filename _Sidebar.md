@@ -1,5 +1,5 @@
 [[Setup]]
 
-[[Le Making of (french) - Jour 1|LeMakingOf J1#01 Introduction]]
+[[Le Making Of - Jour 1 (french) |LeMakingOf J1#01 Introduction]]
 
-[[Le Making of (french) - Jour 2|LeMakingOf J2#01 Objectif]]
+[[Le Making Of - Jour 2 (french) |LeMakingOf J2#01 Objectif]]
