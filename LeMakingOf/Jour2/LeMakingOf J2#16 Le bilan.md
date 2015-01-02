@@ -69,7 +69,7 @@ Le démarrage de *npm test* est terriblement long (probablement à cause de la t
 
 Il faudra que je teste le build via grunt et l'intégration dans une usine logicielle (plus par intérêt professionnel que véritable nécessité sur cette application).
 
-Je n'ai pas testé Protractor, ou le test dIHM en général. A mettre, sur la liste lorsque j'aurai isolé le code dans des vues. 
+Je n'ai pas testé Protractor, ou le test dIHM en général. A mettre, sur la liste lorsque j'aurai résolu les problèmes (le script protractor plante au démarrage). 
 
 &nbsp;
 
