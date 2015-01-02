@@ -37,4 +37,4 @@ Notez que shapeService est injecté dans le contrôleur grâce à la déclaratio
 
 La prochaine étape est de faire à peu près la même chose pour la gestion des couleurs. 
 
-[[Lire la suite|LeMakingOf J2#15 Les couleurs]]
+[[Lire la suite|LeMakingOf J2#16 Les couleurs]]
